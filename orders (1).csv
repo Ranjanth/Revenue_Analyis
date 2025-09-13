@@ -1,0 +1,1001 @@
+OrderID,CustomerID,OrderDate,ShipDate,Region,ProductCategory,ProductName,Quantity,UnitPrice,PaymentMode,Status
+1001,C028,2023-08-10,2023-08-17,West,Furniture,Bed,2,48590,COD,Returned
+1002,C070,2023-11-12,2023-11-22,West,Groceries,Bread,5,18089,UPI,Delayed
+1003,C023,2023-05-23,2023-06-01,South,Groceries,Fruits,5,44290,Net Banking,Shipped
+1004,C127,2023-06-16,2023-06-20,West,Furniture,Sofa,3,22804,UPI,Delayed
+1005,C180,2023-05-22,2023-06-01,North,Sports,Ball,1,16317,Net Banking,Shipped
+1006,C195,2023-05-04,2023-05-13,West,Groceries,Rice,1,19783,Debit Card,Shipped
+1007,C063,2023-06-06,2023-06-13,West,Sports,Gloves,3,28385,COD,Shipped
+1008,C180,2023-08-21,2023-08-27,East,Fashion,Jeans,1,47770,Debit Card,Shipped
+1009,C191,2023-10-02,2023-10-06,South,Furniture,Bed,3,47986,COD,Returned
+1010,C135,2023-11-02,2023-11-08,North,Furniture,Sofa,2,24150,Debit Card,Shipped
+1011,C182,2023-10-01,2023-10-05,East,Electronics,Laptop,5,19645,Debit Card,Shipped
+1012,C193,2023-09-09,2023-09-12,North,Sports,Racket,4,31873,Net Banking,Shipped
+1013,C014,2023-05-10,2023-05-19,North,Electronics,Headphones,4,5355,COD,Shipped
+1014,C014,2023-03-19,2023-03-23,East,Electronics,Phone,1,37073,Net Banking,Shipped
+1015,C159,2023-04-26,2023-05-06,West,Groceries,Bread,3,39069,Net Banking,Shipped
+1016,C159,2023-01-31,2023-02-03,South,Furniture,Sofa,1,10792,Debit Card,Shipped
+1017,C020,2023-03-22,2023-03-24,West,Groceries,Fruits,4,19587,Credit Card,Shipped
+1018,C181,2023-05-25,2023-06-03,North,Furniture,Sofa,5,43831,Debit Card,Shipped
+1019,C140,2023-04-26,2023-04-30,East,Furniture,Chair,1,11373,UPI,Shipped
+1020,C146,2023-05-28,2023-06-06,North,Groceries,Milk,4,18341,COD,Shipped
+1021,C113,2023-02-11,2023-02-13,West,Fashion,Dress,3,2195,Credit Card,Shipped
+1022,C173,2023-10-22,2023-10-24,East,Sports,Bat,2,31334,COD,Shipped
+1023,C072,2023-04-03,2023-04-11,West,Electronics,Headphones,3,27261,UPI,Shipped
+1024,C027,2023-03-24,2023-03-31,West,Groceries,Milk,4,36551,Credit Card,Shipped
+1025,C081,2023-05-10,2023-05-17,North,Groceries,Fruits,1,43600,COD,Shipped
+1026,C014,2023-04-07,2023-04-17,East,Sports,Shoes,4,3882,Debit Card,Shipped
+1027,C034,2023-05-28,2023-06-06,West,Electronics,Laptop,5,16182,Debit Card,Shipped
+1028,C004,2023-10-10,2023-10-18,North,Furniture,Chair,4,8198,Debit Card,Shipped
+1029,C184,2023-05-30,2023-06-09,East,Groceries,Bread,4,16473,Net Banking,Shipped
+1030,C099,2023-04-08,2023-04-18,South,Electronics,Tablet,4,22774,COD,Shipped
+1031,C001,2023-05-25,2023-05-31,West,Furniture,Bed,5,32241,UPI,Shipped
+1032,C196,2023-10-06,2023-10-14,West,Fashion,Jeans,2,37973,Net Banking,Shipped
+1033,C199,2023-07-30,2023-08-01,East,Groceries,Bread,4,43995,Debit Card,Shipped
+1034,C010,2023-03-06,2023-03-16,East,Electronics,Headphones,1,34968,Net Banking,Shipped
+1035,C037,2023-07-29,2023-08-02,North,Groceries,Milk,3,41345,Net Banking,Shipped
+1036,C085,2023-12-12,2023-12-22,West,Fashion,Shoes,5,2852,COD,Shipped
+1037,C162,2023-12-17,2023-12-23,South,Electronics,Headphones,1,42033,Credit Card,Shipped
+1038,C178,2023-06-03,2023-06-05,North,Fashion,Shirt,3,23992,UPI,Shipped
+1039,C063,2023-09-29,2023-10-07,South,Furniture,Table,1,40443,Net Banking,Shipped
+1040,C062,2023-09-12,2023-09-16,South,Groceries,Milk,4,17233,Credit Card,Delayed
+1041,C120,2023-05-28,2023-06-07,South,Electronics,Headphones,3,39007,UPI,Shipped
+1042,C109,2023-12-20,2023-12-26,West,Fashion,Jeans,4,32167,Credit Card,Shipped
+1043,C147,2023-07-03,2023-07-09,East,Electronics,Headphones,3,1030,COD,Delayed
+1044,C200,2023-01-26,2023-02-04,East,Furniture,Cupboard,3,14852,Debit Card,Shipped
+1045,C174,2023-12-04,2023-12-08,North,Electronics,Tablet,4,2686,COD,Shipped
+1046,C034,2023-02-16,2023-02-22,East,Groceries,Oil,2,9161,COD,Delayed
+1047,C094,2023-09-29,2023-10-09,East,Furniture,Sofa,4,19842,UPI,Delayed
+1048,C120,2023-02-08,2023-02-12,South,Groceries,Fruits,3,6418,Net Banking,Shipped
+1049,C138,2023-03-05,2023-03-14,East,Fashion,Dress,4,42347,UPI,Shipped
+1050,C060,2023-08-30,2023-09-01,East,Sports,Ball,1,42141,Net Banking,Returned
+1051,C078,2023-11-29,2023-12-07,North,Furniture,Chair,1,20446,Net Banking,Shipped
+1052,C061,2023-10-03,2023-10-07,West,Groceries,Milk,5,27967,COD,Delayed
+1053,C040,2023-08-01,2023-08-04,West,Sports,Shoes,3,2644,UPI,Shipped
+1054,C114,2023-05-01,2023-05-08,North,Fashion,Dress,3,4468,Net Banking,Shipped
+1055,C032,2023-08-21,2023-08-24,South,Sports,Bat,1,22356,Debit Card,Returned
+1056,C145,2023-04-16,2023-04-19,South,Sports,Ball,2,22032,Debit Card,Delayed
+1057,C153,2023-01-02,2023-01-08,South,Furniture,Cupboard,3,11935,Credit Card,Shipped
+1058,C007,2023-03-09,2023-03-11,East,Furniture,Cupboard,3,1534,Debit Card,Shipped
+1059,C033,2023-08-04,2023-08-14,North,Electronics,Headphones,4,24226,COD,Shipped
+1060,C116,2023-09-15,2023-09-20,North,Sports,Racket,4,42661,Credit Card,Shipped
+1061,C123,2023-07-25,2023-08-02,North,Groceries,Bread,1,5794,UPI,Shipped
+1062,C017,2023-03-06,2023-03-12,East,Groceries,Fruits,5,19826,Net Banking,Shipped
+1063,C111,2023-02-20,2023-02-23,South,Groceries,Bread,2,27619,UPI,Delayed
+1064,C103,2023-08-01,2023-08-04,East,Groceries,Milk,3,25030,Debit Card,Shipped
+1065,C122,2023-02-04,2023-02-07,North,Electronics,Headphones,1,49297,UPI,Delayed
+1066,C143,2023-01-31,2023-02-10,East,Electronics,Headphones,3,44103,Net Banking,Delayed
+1067,C185,2023-01-27,2023-02-02,East,Fashion,Shirt,5,33753,Debit Card,Shipped
+1068,C124,2023-04-25,2023-04-28,East,Sports,Racket,1,18756,COD,Shipped
+1069,C110,2023-10-15,2023-10-25,North,Sports,Racket,1,12323,UPI,Delayed
+1070,C080,2023-06-23,2023-06-30,North,Furniture,Table,5,43579,Net Banking,Shipped
+1071,C190,2023-11-21,2023-11-23,North,Sports,Ball,4,28014,Net Banking,Shipped
+1072,C095,2023-06-09,2023-06-16,North,Electronics,Phone,2,49942,COD,Shipped
+1073,C021,2023-05-20,2023-05-29,West,Groceries,Fruits,4,27643,UPI,Shipped
+1074,C132,2023-02-28,2023-03-07,West,Electronics,Tablet,5,32391,COD,Shipped
+1075,C012,2023-04-23,2023-05-01,North,Electronics,Phone,3,14343,Debit Card,Delayed
+1076,C075,2023-06-17,2023-06-20,North,Groceries,Bread,2,8966,Net Banking,Shipped
+1077,C059,2023-09-14,2023-09-24,East,Electronics,Headphones,1,29088,Credit Card,Shipped
+1078,C020,2023-06-10,2023-06-18,West,Groceries,Milk,1,27044,Credit Card,Returned
+1079,C044,2023-11-13,2023-11-22,East,Electronics,Headphones,1,16445,Net Banking,Shipped
+1080,C135,2023-02-10,2023-02-18,East,Fashion,Jeans,3,11518,Credit Card,Shipped
+1081,C030,2023-09-29,2023-10-09,South,Fashion,Jacket,2,15984,Credit Card,Shipped
+1082,C051,2023-03-30,2023-04-03,North,Furniture,Bed,4,49943,COD,Delayed
+1083,C115,2023-12-15,2023-12-22,East,Furniture,Bed,1,31231,Net Banking,Shipped
+1084,C071,2023-10-30,2023-11-01,East,Sports,Bat,3,30760,Net Banking,Shipped
+1085,C095,2023-05-27,2023-05-30,North,Sports,Gloves,5,25697,Net Banking,Shipped
+1086,C190,2023-01-22,2023-01-31,South,Fashion,Dress,4,33357,Debit Card,Returned
+1087,C116,2023-02-22,2023-03-01,North,Sports,Ball,1,16736,Net Banking,Returned
+1088,C135,2023-09-25,2023-09-29,East,Fashion,Jacket,4,27289,UPI,Shipped
+1089,C014,2023-11-20,2023-11-27,North,Fashion,Shirt,5,44958,Net Banking,Shipped
+1090,C186,2023-12-03,2023-12-07,East,Electronics,Camera,2,23425,UPI,Returned
+1091,C179,2023-12-06,2023-12-14,South,Sports,Bat,3,37129,Net Banking,Shipped
+1092,C085,2023-03-07,2023-03-17,North,Groceries,Fruits,3,1694,UPI,Shipped
+1093,C055,2023-06-24,2023-07-03,South,Furniture,Table,2,5557,UPI,Delayed
+1094,C026,2023-09-17,2023-09-27,North,Fashion,Dress,2,39641,Net Banking,Shipped
+1095,C047,2023-12-21,2023-12-25,West,Electronics,Headphones,3,44826,Debit Card,Returned
+1096,C157,2023-05-26,2023-06-04,South,Sports,Ball,3,31237,Debit Card,Shipped
+1097,C147,2023-08-14,2023-08-23,East,Groceries,Fruits,5,27937,Debit Card,Delayed
+1098,C155,2023-03-12,2023-03-18,North,Groceries,Milk,5,7223,COD,Delayed
+1099,C073,2023-02-12,2023-02-16,East,Groceries,Fruits,2,29170,Credit Card,Returned
+1100,C057,2023-08-19,2023-08-26,North,Groceries,Rice,4,33399,UPI,Shipped
+1101,C021,2023-07-11,2023-07-16,North,Fashion,Shirt,3,10071,Debit Card,Shipped
+1102,C121,2023-12-23,2023-12-27,West,Groceries,Fruits,1,5692,Credit Card,Shipped
+1103,C039,2023-10-08,2023-10-18,West,Electronics,Tablet,2,20236,Credit Card,Shipped
+1104,C108,2023-11-24,2023-12-03,North,Electronics,Headphones,5,35630,Credit Card,Shipped
+1105,C148,2023-05-04,2023-05-08,East,Groceries,Rice,5,23622,Debit Card,Shipped
+1106,C048,2023-12-07,2023-12-10,East,Electronics,Camera,5,33748,COD,Shipped
+1107,C100,2023-08-29,2023-08-31,West,Fashion,Jacket,1,23902,Credit Card,Shipped
+1108,C188,2023-12-03,2023-12-06,East,Furniture,Chair,3,36283,UPI,Delayed
+1109,C045,2023-12-17,2023-12-26,West,Furniture,Table,1,47426,Net Banking,Shipped
+1110,C052,2023-01-23,2023-01-28,North,Fashion,Jacket,5,26598,COD,Shipped
+1111,C010,2023-11-28,2023-12-03,East,Fashion,Shirt,3,18405,Credit Card,Delayed
+1112,C112,2023-07-24,2023-08-02,West,Fashion,Jeans,4,45855,Net Banking,Shipped
+1113,C133,2023-05-17,2023-05-20,West,Electronics,Headphones,5,12326,COD,Shipped
+1114,C027,2023-02-10,2023-02-17,East,Fashion,Shoes,5,47532,Net Banking,Shipped
+1115,C114,2023-06-29,2023-07-08,North,Fashion,Dress,4,18493,Credit Card,Shipped
+1116,C164,2023-07-27,2023-08-03,South,Electronics,Phone,5,44939,Net Banking,Shipped
+1117,C018,2023-05-01,2023-05-08,East,Groceries,Fruits,1,40155,Debit Card,Shipped
+1118,C095,2023-07-10,2023-07-19,North,Sports,Ball,5,24548,Net Banking,Shipped
+1119,C072,2023-05-08,2023-05-11,North,Furniture,Bed,5,25861,COD,Shipped
+1120,C199,2023-05-14,2023-05-23,South,Sports,Racket,4,13618,Credit Card,Shipped
+1121,C019,2023-08-20,2023-08-24,West,Electronics,Tablet,3,47000,Credit Card,Shipped
+1122,C075,2023-06-03,2023-06-07,South,Fashion,Dress,2,8453,Debit Card,Delayed
+1123,C061,2023-09-10,2023-09-12,East,Sports,Gloves,3,31131,COD,Shipped
+1124,C023,2023-02-03,2023-02-09,West,Groceries,Fruits,4,27332,COD,Shipped
+1125,C082,2023-11-25,2023-11-28,West,Groceries,Fruits,3,8910,COD,Shipped
+1126,C047,2023-03-08,2023-03-16,North,Electronics,Camera,2,20431,Debit Card,Shipped
+1127,C182,2023-04-26,2023-05-03,East,Electronics,Tablet,2,42119,COD,Shipped
+1128,C161,2023-06-05,2023-06-15,North,Sports,Ball,5,38553,Debit Card,Shipped
+1129,C160,2023-11-06,2023-11-13,North,Electronics,Laptop,1,42538,COD,Shipped
+1130,C054,2023-10-20,2023-10-28,North,Groceries,Fruits,3,42568,UPI,Shipped
+1131,C176,2023-07-27,2023-08-02,West,Electronics,Laptop,2,29309,Net Banking,Shipped
+1132,C053,2023-06-24,2023-06-28,East,Fashion,Jacket,4,9069,UPI,Shipped
+1133,C028,2023-06-13,2023-06-18,West,Electronics,Tablet,4,16747,Debit Card,Shipped
+1134,C075,2023-07-16,2023-07-24,South,Furniture,Sofa,5,47759,UPI,Shipped
+1135,C041,2023-09-13,2023-09-23,West,Groceries,Milk,4,2018,Credit Card,Returned
+1136,C130,2023-08-23,2023-08-28,South,Sports,Racket,1,3812,UPI,Shipped
+1137,C168,2023-12-11,2023-12-20,East,Sports,Bat,1,28741,Debit Card,Delayed
+1138,C187,2023-07-07,2023-07-15,East,Electronics,Headphones,1,37873,COD,Shipped
+1139,C142,2023-05-28,2023-05-31,West,Sports,Shoes,5,18831,COD,Shipped
+1140,C031,2023-03-07,2023-03-10,West,Fashion,Jacket,5,24460,Debit Card,Shipped
+1141,C131,2023-07-25,2023-08-04,North,Electronics,Laptop,2,47265,UPI,Delayed
+1142,C133,2023-08-22,2023-08-26,South,Fashion,Dress,3,11149,Net Banking,Returned
+1143,C190,2023-06-03,2023-06-10,West,Sports,Racket,4,1590,UPI,Shipped
+1144,C029,2023-08-02,2023-08-08,North,Sports,Shoes,3,43464,COD,Shipped
+1145,C185,2023-01-27,2023-02-05,South,Sports,Gloves,4,10184,Debit Card,Shipped
+1146,C180,2023-02-26,2023-03-03,North,Groceries,Milk,4,10424,Net Banking,Shipped
+1147,C106,2023-09-14,2023-09-23,North,Furniture,Cupboard,2,37258,UPI,Returned
+1148,C123,2023-09-27,2023-10-05,East,Furniture,Bed,5,22934,COD,Shipped
+1149,C198,2023-12-15,2023-12-21,West,Furniture,Table,3,37074,UPI,Shipped
+1150,C077,2023-05-28,2023-06-02,West,Fashion,Shoes,3,37232,UPI,Shipped
+1151,C147,2023-12-13,2023-12-23,West,Groceries,Milk,2,19535,Credit Card,Shipped
+1152,C183,2023-02-10,2023-02-17,West,Fashion,Shoes,2,13742,COD,Shipped
+1153,C144,2023-12-23,2023-12-29,South,Electronics,Camera,5,16181,Debit Card,Shipped
+1154,C136,2023-04-26,2023-05-01,North,Electronics,Headphones,3,47512,Net Banking,Shipped
+1155,C198,2023-03-12,2023-03-14,South,Groceries,Bread,4,43133,Debit Card,Delayed
+1156,C074,2023-06-14,2023-06-20,North,Electronics,Camera,2,35571,Credit Card,Returned
+1157,C045,2023-08-02,2023-08-06,North,Groceries,Bread,2,49586,UPI,Delayed
+1158,C003,2023-06-02,2023-06-05,East,Fashion,Shoes,5,34861,Net Banking,Delayed
+1159,C035,2023-09-16,2023-09-25,East,Furniture,Chair,3,11149,Net Banking,Shipped
+1160,C184,2023-04-06,2023-04-08,East,Fashion,Dress,2,12001,COD,Delayed
+1161,C104,2023-08-07,2023-08-17,East,Electronics,Headphones,1,12609,Debit Card,Shipped
+1162,C064,2023-01-04,2023-01-10,West,Furniture,Bed,3,22102,UPI,Shipped
+1163,C147,2023-01-06,2023-01-12,East,Furniture,Chair,1,31000,UPI,Shipped
+1164,C176,2023-09-15,2023-09-21,North,Fashion,Jacket,5,14973,Debit Card,Returned
+1165,C123,2023-03-20,2023-03-29,East,Groceries,Fruits,4,35726,Debit Card,Delayed
+1166,C175,2023-11-02,2023-11-05,West,Sports,Racket,1,37473,Credit Card,Shipped
+1167,C141,2023-09-16,2023-09-21,South,Furniture,Sofa,5,29456,Credit Card,Shipped
+1168,C184,2023-10-26,2023-11-04,North,Sports,Shoes,1,30216,Debit Card,Shipped
+1169,C117,2023-10-16,2023-10-18,West,Fashion,Shirt,4,17176,Credit Card,Delayed
+1170,C149,2023-02-07,2023-02-09,West,Fashion,Shirt,5,4448,Credit Card,Returned
+1171,C121,2023-01-17,2023-01-23,West,Furniture,Table,4,25040,Net Banking,Shipped
+1172,C097,2023-07-12,2023-07-15,South,Fashion,Shirt,2,35709,Net Banking,Shipped
+1173,C187,2023-04-25,2023-04-27,North,Fashion,Shoes,5,28295,COD,Shipped
+1174,C059,2023-05-07,2023-05-16,East,Furniture,Sofa,2,48015,Credit Card,Shipped
+1175,C170,2023-08-03,2023-08-05,South,Furniture,Chair,1,39424,Credit Card,Shipped
+1176,C173,2023-12-27,2023-12-29,South,Electronics,Headphones,4,15857,COD,Shipped
+1177,C199,2023-01-29,2023-02-02,East,Furniture,Cupboard,3,38345,COD,Delayed
+1178,C083,2023-05-02,2023-05-08,South,Sports,Ball,4,20193,UPI,Shipped
+1179,C152,2023-03-31,2023-04-08,West,Electronics,Tablet,4,34871,UPI,Shipped
+1180,C105,2023-03-18,2023-03-24,West,Furniture,Cupboard,4,16292,Debit Card,Shipped
+1181,C182,2023-03-15,2023-03-24,North,Sports,Shoes,4,37022,COD,Shipped
+1182,C063,2023-05-11,2023-05-16,East,Electronics,Headphones,3,6559,COD,Delayed
+1183,C049,2023-01-27,2023-02-02,West,Sports,Gloves,1,5269,Debit Card,Delayed
+1184,C151,2023-12-10,2023-12-20,South,Groceries,Oil,3,20369,Credit Card,Shipped
+1185,C049,2023-03-02,2023-03-11,South,Sports,Ball,4,16184,COD,Shipped
+1186,C073,2023-07-14,2023-07-23,East,Fashion,Jacket,3,34107,Net Banking,Shipped
+1187,C185,2023-08-29,2023-09-05,South,Fashion,Jacket,4,3496,COD,Delayed
+1188,C190,2023-03-16,2023-03-18,East,Sports,Gloves,5,47686,Net Banking,Shipped
+1189,C051,2023-06-18,2023-06-23,West,Sports,Ball,4,36586,UPI,Shipped
+1190,C126,2023-11-25,2023-12-04,West,Furniture,Sofa,2,9672,COD,Shipped
+1191,C139,2023-11-25,2023-11-27,North,Electronics,Laptop,1,27526,Debit Card,Delayed
+1192,C060,2023-02-04,2023-02-08,North,Furniture,Cupboard,4,24958,Credit Card,Shipped
+1193,C171,2023-11-12,2023-11-21,West,Electronics,Laptop,5,36652,Net Banking,Shipped
+1194,C136,2023-05-21,2023-05-31,East,Electronics,Camera,4,12248,Credit Card,Returned
+1195,C135,2023-03-18,2023-03-23,South,Sports,Gloves,3,23728,UPI,Delayed
+1196,C021,2023-07-11,2023-07-19,West,Sports,Ball,2,20159,Credit Card,Shipped
+1197,C167,2023-01-17,2023-01-20,West,Groceries,Bread,5,31695,Credit Card,Shipped
+1198,C180,2023-03-29,2023-04-01,West,Groceries,Milk,5,6749,COD,Returned
+1199,C059,2023-04-19,2023-04-28,East,Electronics,Laptop,3,36088,COD,Shipped
+1200,C046,2023-06-11,2023-06-13,South,Sports,Ball,4,5542,UPI,Shipped
+1201,C062,2023-10-18,2023-10-26,East,Groceries,Oil,1,33319,UPI,Shipped
+1202,C112,2023-04-29,2023-05-02,East,Sports,Gloves,5,26498,UPI,Shipped
+1203,C070,2023-08-19,2023-08-28,South,Fashion,Dress,4,28801,Debit Card,Shipped
+1204,C170,2023-07-14,2023-07-17,East,Furniture,Chair,1,18061,Debit Card,Shipped
+1205,C163,2023-03-20,2023-03-28,East,Fashion,Shirt,1,840,UPI,Shipped
+1206,C195,2023-05-19,2023-05-22,South,Electronics,Phone,4,29915,COD,Shipped
+1207,C105,2023-02-22,2023-02-24,North,Fashion,Dress,1,39620,COD,Delayed
+1208,C099,2023-01-07,2023-01-13,West,Groceries,Rice,5,16408,COD,Shipped
+1209,C176,2023-07-14,2023-07-18,South,Fashion,Jacket,3,32817,Debit Card,Shipped
+1210,C112,2023-05-22,2023-05-30,East,Groceries,Rice,3,16995,Debit Card,Delayed
+1211,C127,2023-11-01,2023-11-06,West,Electronics,Phone,3,943,Net Banking,Shipped
+1212,C159,2023-07-14,2023-07-21,West,Fashion,Shoes,5,9421,UPI,Shipped
+1213,C178,2023-04-13,2023-04-22,East,Furniture,Bed,3,19600,Net Banking,Returned
+1214,C063,2023-06-16,2023-06-24,East,Groceries,Milk,1,37452,Debit Card,Shipped
+1215,C140,2023-04-03,2023-04-13,North,Groceries,Oil,4,19592,Credit Card,Delayed
+1216,C105,2023-12-11,2023-12-20,South,Fashion,Jeans,3,43666,Debit Card,Delayed
+1217,C097,2023-02-07,2023-02-16,West,Sports,Shoes,5,33701,Net Banking,Shipped
+1218,C093,2023-12-26,2024-01-05,North,Electronics,Phone,3,11401,COD,Shipped
+1219,C166,2023-12-13,2023-12-21,East,Groceries,Rice,1,6962,UPI,Shipped
+1220,C192,2023-09-23,2023-10-03,South,Groceries,Milk,4,30847,COD,Shipped
+1221,C039,2023-06-26,2023-06-28,West,Electronics,Tablet,4,6126,Credit Card,Delayed
+1222,C187,2023-03-14,2023-03-21,East,Fashion,Shoes,2,34651,Net Banking,Shipped
+1223,C025,2023-08-13,2023-08-22,East,Electronics,Tablet,1,47081,Credit Card,Shipped
+1224,C088,2023-11-28,2023-12-01,South,Furniture,Cupboard,2,36669,Debit Card,Shipped
+1225,C110,2023-08-25,2023-08-30,West,Furniture,Table,4,26424,Credit Card,Delayed
+1226,C051,2023-08-19,2023-08-27,West,Electronics,Phone,2,18741,Credit Card,Shipped
+1227,C138,2023-04-06,2023-04-13,East,Furniture,Bed,1,17693,Net Banking,Shipped
+1228,C164,2023-06-10,2023-06-18,West,Sports,Bat,3,23567,Net Banking,Shipped
+1229,C173,2023-12-28,2024-01-03,North,Furniture,Sofa,1,16135,UPI,Shipped
+1230,C096,2023-12-22,2023-12-26,West,Groceries,Fruits,2,38170,Net Banking,Shipped
+1231,C125,2023-11-22,2023-12-02,South,Sports,Ball,4,19429,Debit Card,Shipped
+1232,C116,2023-11-14,2023-11-16,East,Electronics,Headphones,2,13287,Net Banking,Returned
+1233,C130,2023-12-01,2023-12-10,West,Groceries,Bread,4,32527,Debit Card,Shipped
+1234,C008,2023-04-23,2023-04-29,North,Fashion,Jeans,5,19418,Debit Card,Delayed
+1235,C145,2023-09-11,2023-09-21,North,Sports,Bat,3,36093,UPI,Shipped
+1236,C194,2023-01-22,2023-01-31,South,Groceries,Rice,2,20010,Credit Card,Shipped
+1237,C090,2023-02-14,2023-02-23,North,Furniture,Table,5,45663,UPI,Delayed
+1238,C157,2023-11-20,2023-11-28,South,Sports,Ball,2,14062,Credit Card,Shipped
+1239,C137,2023-05-24,2023-06-03,South,Fashion,Jacket,3,38034,UPI,Returned
+1240,C132,2023-12-14,2023-12-17,South,Groceries,Rice,3,43484,Debit Card,Delayed
+1241,C034,2023-05-08,2023-05-12,East,Furniture,Bed,4,9817,COD,Shipped
+1242,C161,2023-08-01,2023-08-09,West,Electronics,Laptop,4,34291,UPI,Shipped
+1243,C095,2023-08-21,2023-08-30,East,Sports,Bat,1,48402,Net Banking,Shipped
+1244,C179,2023-07-03,2023-07-06,West,Furniture,Bed,2,32921,UPI,Shipped
+1245,C073,2023-06-22,2023-07-02,South,Sports,Shoes,3,45231,Credit Card,Shipped
+1246,C161,2023-08-24,2023-08-26,North,Furniture,Bed,4,544,Net Banking,Shipped
+1247,C177,2023-03-09,2023-03-15,South,Fashion,Shirt,3,16909,Credit Card,Shipped
+1248,C167,2023-03-26,2023-03-28,West,Fashion,Jeans,4,43457,Credit Card,Delayed
+1249,C001,2023-04-20,2023-04-29,North,Furniture,Cupboard,2,34542,Net Banking,Shipped
+1250,C179,2023-06-25,2023-06-28,West,Furniture,Bed,1,15504,Net Banking,Shipped
+1251,C027,2023-02-22,2023-03-01,East,Fashion,Jeans,4,49858,Debit Card,Shipped
+1252,C174,2023-03-15,2023-03-18,North,Sports,Ball,4,23515,Debit Card,Shipped
+1253,C039,2023-07-30,2023-08-08,South,Electronics,Laptop,2,49812,Credit Card,Shipped
+1254,C099,2023-06-29,2023-07-07,East,Furniture,Table,3,42745,Credit Card,Shipped
+1255,C154,2023-11-04,2023-11-10,North,Fashion,Jeans,5,40275,COD,Shipped
+1256,C101,2023-06-01,2023-06-03,South,Groceries,Bread,1,16299,Net Banking,Shipped
+1257,C019,2023-09-28,2023-09-30,East,Fashion,Jeans,4,37749,Net Banking,Shipped
+1258,C175,2023-03-30,2023-04-08,North,Electronics,Camera,1,1403,UPI,Shipped
+1259,C016,2023-07-23,2023-08-02,East,Sports,Shoes,4,46493,Net Banking,Shipped
+1260,C138,2023-10-03,2023-10-07,East,Electronics,Tablet,1,34008,Debit Card,Returned
+1261,C040,2023-10-02,2023-10-09,West,Sports,Bat,3,46288,Net Banking,Delayed
+1262,C062,2023-01-30,2023-02-04,North,Groceries,Rice,4,40627,COD,Shipped
+1263,C171,2023-12-03,2023-12-07,North,Electronics,Phone,1,11236,Net Banking,Returned
+1264,C134,2023-09-22,2023-09-28,South,Fashion,Jeans,3,48533,Credit Card,Delayed
+1265,C008,2023-06-21,2023-06-29,East,Sports,Bat,3,47182,COD,Shipped
+1266,C128,2023-08-22,2023-09-01,East,Electronics,Headphones,5,11436,UPI,Shipped
+1267,C198,2023-02-22,2023-02-25,South,Sports,Bat,1,1305,Debit Card,Shipped
+1268,C094,2023-07-16,2023-07-20,South,Electronics,Camera,4,15213,UPI,Shipped
+1269,C185,2023-06-13,2023-06-19,North,Sports,Racket,1,33401,Credit Card,Shipped
+1270,C133,2023-01-24,2023-02-01,North,Groceries,Milk,3,21949,Credit Card,Shipped
+1271,C003,2023-07-08,2023-07-13,East,Sports,Racket,5,16397,Net Banking,Shipped
+1272,C127,2023-04-11,2023-04-21,South,Furniture,Chair,4,2066,Debit Card,Shipped
+1273,C163,2023-12-22,2023-12-24,East,Electronics,Headphones,3,7312,Debit Card,Shipped
+1274,C061,2023-08-03,2023-08-12,North,Furniture,Sofa,1,3377,Debit Card,Delayed
+1275,C134,2023-07-31,2023-08-07,West,Electronics,Camera,1,33623,Debit Card,Shipped
+1276,C101,2023-02-08,2023-02-10,West,Furniture,Table,3,17604,UPI,Returned
+1277,C101,2023-12-25,2024-01-01,East,Groceries,Milk,2,5394,Debit Card,Shipped
+1278,C198,2023-10-27,2023-10-30,South,Electronics,Phone,4,31043,UPI,Shipped
+1279,C138,2023-07-03,2023-07-08,West,Fashion,Shoes,3,8358,Credit Card,Shipped
+1280,C176,2023-06-05,2023-06-07,South,Fashion,Jeans,1,47106,Debit Card,Returned
+1281,C102,2023-09-20,2023-09-22,East,Fashion,Jeans,1,27002,Net Banking,Shipped
+1282,C141,2023-05-08,2023-05-11,West,Electronics,Phone,1,1283,Credit Card,Delayed
+1283,C057,2023-03-08,2023-03-13,West,Fashion,Shirt,5,38911,UPI,Returned
+1284,C020,2023-01-12,2023-01-15,South,Groceries,Oil,1,22228,Credit Card,Shipped
+1285,C119,2023-01-26,2023-01-30,West,Groceries,Bread,1,25582,Net Banking,Shipped
+1286,C055,2023-04-06,2023-04-12,East,Groceries,Oil,1,40746,COD,Shipped
+1287,C166,2023-06-01,2023-06-10,West,Sports,Shoes,1,6248,UPI,Shipped
+1288,C108,2023-04-13,2023-04-23,South,Sports,Bat,4,47251,UPI,Shipped
+1289,C125,2023-06-26,2023-07-06,East,Groceries,Milk,2,2208,UPI,Shipped
+1290,C008,2023-05-24,2023-05-26,West,Sports,Racket,5,15754,Debit Card,Shipped
+1291,C169,2023-05-04,2023-05-10,North,Furniture,Cupboard,4,23752,Debit Card,Shipped
+1292,C152,2023-06-12,2023-06-19,North,Fashion,Dress,5,9812,COD,Returned
+1293,C127,2023-10-05,2023-10-11,South,Groceries,Rice,1,4181,Debit Card,Shipped
+1294,C006,2023-09-27,2023-10-06,North,Fashion,Dress,2,9051,UPI,Delayed
+1295,C083,2023-01-31,2023-02-02,South,Sports,Ball,1,34991,UPI,Returned
+1296,C096,2023-12-27,2024-01-04,North,Fashion,Jacket,3,9442,Debit Card,Delayed
+1297,C112,2023-11-24,2023-12-03,East,Furniture,Cupboard,5,23884,Debit Card,Shipped
+1298,C045,2023-07-13,2023-07-19,East,Furniture,Table,1,46506,COD,Shipped
+1299,C198,2023-10-18,2023-10-20,South,Sports,Racket,5,14976,COD,Shipped
+1300,C128,2023-03-14,2023-03-21,North,Furniture,Sofa,3,11502,Credit Card,Delayed
+1301,C172,2023-11-24,2023-12-01,West,Electronics,Tablet,2,16853,Credit Card,Shipped
+1302,C028,2023-01-01,2023-01-03,West,Groceries,Bread,2,27633,Net Banking,Delayed
+1303,C090,2023-10-07,2023-10-15,North,Groceries,Fruits,2,11159,Net Banking,Shipped
+1304,C009,2023-05-31,2023-06-02,East,Fashion,Shirt,1,22900,Debit Card,Delayed
+1305,C042,2023-02-08,2023-02-18,North,Fashion,Dress,5,32136,Credit Card,Shipped
+1306,C168,2023-03-26,2023-04-03,South,Electronics,Laptop,3,13970,Debit Card,Shipped
+1307,C142,2023-10-04,2023-10-10,East,Fashion,Jeans,1,3752,Net Banking,Shipped
+1308,C126,2023-03-20,2023-03-22,East,Electronics,Headphones,1,19803,COD,Shipped
+1309,C025,2023-01-14,2023-01-19,South,Fashion,Shirt,4,8069,UPI,Delayed
+1310,C121,2023-09-08,2023-09-14,North,Sports,Shoes,2,24815,Net Banking,Shipped
+1311,C115,2023-01-23,2023-01-29,West,Groceries,Milk,2,18100,COD,Shipped
+1312,C193,2023-12-23,2023-12-26,North,Fashion,Dress,4,39148,Debit Card,Shipped
+1313,C100,2023-09-25,2023-10-03,West,Sports,Ball,4,20085,Credit Card,Shipped
+1314,C183,2023-01-18,2023-01-28,South,Electronics,Headphones,2,11455,Debit Card,Delayed
+1315,C033,2023-01-22,2023-01-30,North,Groceries,Oil,2,39497,UPI,Shipped
+1316,C187,2023-02-04,2023-02-07,West,Sports,Shoes,5,21873,UPI,Shipped
+1317,C004,2023-12-25,2024-01-04,West,Electronics,Headphones,2,10212,COD,Shipped
+1318,C195,2023-02-21,2023-02-24,North,Fashion,Dress,3,27428,UPI,Shipped
+1319,C125,2023-10-20,2023-10-29,North,Furniture,Sofa,4,9927,COD,Shipped
+1320,C178,2023-07-25,2023-07-27,West,Fashion,Jeans,1,49373,Net Banking,Returned
+1321,C096,2023-01-11,2023-01-18,East,Fashion,Jacket,4,46125,Credit Card,Returned
+1322,C059,2023-03-10,2023-03-16,West,Fashion,Jacket,4,40147,Credit Card,Shipped
+1323,C055,2023-07-28,2023-08-06,East,Electronics,Camera,2,4800,UPI,Delayed
+1324,C104,2023-03-11,2023-03-21,North,Furniture,Table,2,4276,Debit Card,Shipped
+1325,C013,2023-07-04,2023-07-09,East,Fashion,Shoes,5,26514,Credit Card,Shipped
+1326,C062,2023-07-10,2023-07-19,West,Furniture,Bed,5,36632,UPI,Shipped
+1327,C067,2023-12-19,2023-12-22,East,Electronics,Headphones,1,11176,COD,Delayed
+1328,C055,2023-04-24,2023-04-29,South,Fashion,Shoes,5,1814,Credit Card,Shipped
+1329,C034,2023-11-28,2023-12-02,North,Furniture,Sofa,5,20518,UPI,Shipped
+1330,C097,2023-06-28,2023-07-07,East,Furniture,Bed,3,44880,COD,Delayed
+1331,C102,2023-10-27,2023-10-30,North,Sports,Racket,5,42924,COD,Shipped
+1332,C077,2023-12-17,2023-12-20,West,Electronics,Tablet,3,42482,UPI,Delayed
+1333,C067,2023-12-02,2023-12-08,South,Furniture,Cupboard,2,4220,COD,Shipped
+1334,C082,2023-12-15,2023-12-19,North,Groceries,Milk,3,27931,Net Banking,Shipped
+1335,C010,2023-10-26,2023-10-31,East,Furniture,Cupboard,4,44531,UPI,Shipped
+1336,C044,2023-12-03,2023-12-13,South,Fashion,Shirt,4,8884,UPI,Delayed
+1337,C144,2023-04-04,2023-04-11,North,Furniture,Sofa,2,49272,UPI,Shipped
+1338,C085,2023-07-10,2023-07-16,East,Groceries,Rice,4,4017,COD,Shipped
+1339,C159,2023-02-06,2023-02-15,South,Sports,Bat,4,35223,UPI,Shipped
+1340,C039,2023-03-12,2023-03-17,East,Groceries,Fruits,4,9886,UPI,Delayed
+1341,C047,2023-02-11,2023-02-20,East,Furniture,Sofa,1,808,Net Banking,Shipped
+1342,C195,2023-03-28,2023-04-01,West,Electronics,Phone,5,28923,Net Banking,Shipped
+1343,C123,2023-07-16,2023-07-18,North,Sports,Ball,3,1422,UPI,Delayed
+1344,C136,2023-04-08,2023-04-10,North,Furniture,Table,3,20953,Debit Card,Shipped
+1345,C129,2023-10-29,2023-11-04,South,Electronics,Laptop,3,19559,Net Banking,Delayed
+1346,C153,2023-09-26,2023-10-03,West,Furniture,Sofa,4,24043,Debit Card,Shipped
+1347,C104,2023-01-10,2023-01-15,South,Furniture,Table,1,39146,COD,Shipped
+1348,C094,2023-12-31,2024-01-02,West,Fashion,Dress,5,3684,COD,Returned
+1349,C170,2023-02-25,2023-02-27,North,Electronics,Headphones,4,25420,Credit Card,Shipped
+1350,C122,2023-12-26,2023-12-30,South,Electronics,Tablet,4,43862,Credit Card,Shipped
+1351,C070,2023-11-15,2023-11-19,West,Electronics,Camera,5,8215,UPI,Shipped
+1352,C028,2023-09-12,2023-09-17,South,Fashion,Dress,2,23956,Net Banking,Shipped
+1353,C011,2023-10-08,2023-10-17,South,Groceries,Milk,2,679,Credit Card,Shipped
+1354,C029,2023-10-21,2023-10-30,South,Electronics,Camera,1,47919,Credit Card,Returned
+1355,C165,2023-04-29,2023-05-08,East,Fashion,Shoes,1,7041,Debit Card,Delayed
+1356,C075,2023-07-04,2023-07-11,West,Electronics,Laptop,1,1133,Debit Card,Shipped
+1357,C044,2023-06-18,2023-06-25,West,Sports,Racket,1,24920,UPI,Shipped
+1358,C103,2023-07-24,2023-08-02,East,Groceries,Bread,4,43022,Debit Card,Shipped
+1359,C179,2023-01-31,2023-02-04,North,Groceries,Fruits,4,37786,Net Banking,Shipped
+1360,C098,2023-07-03,2023-07-05,South,Groceries,Bread,1,27453,Net Banking,Shipped
+1361,C067,2023-12-02,2023-12-09,North,Sports,Gloves,5,15179,UPI,Shipped
+1362,C177,2023-12-25,2023-12-28,West,Furniture,Bed,3,43996,Net Banking,Shipped
+1363,C143,2023-11-10,2023-11-12,North,Furniture,Cupboard,4,32995,Debit Card,Shipped
+1364,C126,2023-06-14,2023-06-19,East,Fashion,Shirt,5,15095,COD,Shipped
+1365,C104,2023-05-01,2023-05-04,West,Groceries,Fruits,4,6268,Net Banking,Shipped
+1366,C031,2023-09-12,2023-09-14,North,Groceries,Bread,1,37012,COD,Shipped
+1367,C024,2023-11-06,2023-11-12,South,Groceries,Milk,3,4056,Debit Card,Delayed
+1368,C085,2023-10-14,2023-10-23,East,Groceries,Rice,1,43682,Debit Card,Shipped
+1369,C091,2023-11-21,2023-11-27,East,Electronics,Laptop,2,32771,Debit Card,Delayed
+1370,C191,2023-07-29,2023-08-01,East,Sports,Ball,2,8413,Net Banking,Shipped
+1371,C049,2023-06-23,2023-06-26,West,Electronics,Camera,1,30024,Net Banking,Shipped
+1372,C130,2023-03-10,2023-03-19,North,Sports,Bat,5,28864,COD,Shipped
+1373,C131,2023-04-01,2023-04-05,South,Electronics,Headphones,5,40225,UPI,Shipped
+1374,C099,2023-08-03,2023-08-08,East,Groceries,Milk,3,30177,Debit Card,Shipped
+1375,C155,2023-12-25,2024-01-04,East,Sports,Racket,5,41956,Debit Card,Shipped
+1376,C160,2024-01-01,2024-01-07,East,Furniture,Table,5,36052,UPI,Delayed
+1377,C195,2023-06-30,2023-07-10,West,Sports,Gloves,4,44687,COD,Shipped
+1378,C109,2023-01-07,2023-01-17,North,Electronics,Headphones,2,3977,Credit Card,Shipped
+1379,C193,2023-03-24,2023-03-30,East,Furniture,Chair,3,13869,COD,Shipped
+1380,C116,2023-02-22,2023-03-04,South,Sports,Shoes,2,33983,UPI,Shipped
+1381,C013,2023-07-15,2023-07-23,West,Fashion,Dress,1,1349,UPI,Shipped
+1382,C200,2023-08-15,2023-08-20,East,Sports,Gloves,5,13375,Debit Card,Shipped
+1383,C046,2023-12-16,2023-12-19,South,Furniture,Cupboard,1,25220,Credit Card,Shipped
+1384,C143,2023-05-16,2023-05-20,South,Sports,Racket,1,22163,Net Banking,Delayed
+1385,C040,2023-01-21,2023-01-25,East,Sports,Bat,5,43877,UPI,Shipped
+1386,C147,2023-10-09,2023-10-16,North,Fashion,Dress,2,12550,COD,Shipped
+1387,C130,2023-03-23,2023-03-31,West,Electronics,Tablet,2,14482,UPI,Shipped
+1388,C076,2023-04-22,2023-05-02,West,Sports,Bat,1,44339,UPI,Shipped
+1389,C165,2023-11-11,2023-11-16,North,Fashion,Shoes,1,25788,UPI,Shipped
+1390,C073,2023-01-13,2023-01-23,East,Sports,Gloves,4,32403,Credit Card,Shipped
+1391,C167,2023-04-09,2023-04-16,North,Electronics,Phone,5,35444,Credit Card,Shipped
+1392,C054,2023-12-10,2023-12-15,West,Electronics,Phone,5,46554,Net Banking,Shipped
+1393,C019,2023-12-18,2023-12-22,North,Groceries,Milk,1,6235,Credit Card,Shipped
+1394,C065,2023-10-13,2023-10-16,South,Fashion,Shoes,4,30064,Net Banking,Shipped
+1395,C005,2023-07-19,2023-07-22,North,Sports,Bat,5,3482,Credit Card,Shipped
+1396,C129,2023-02-24,2023-03-02,East,Sports,Bat,3,29183,Net Banking,Shipped
+1397,C170,2023-01-16,2023-01-25,South,Sports,Ball,2,49439,Net Banking,Delayed
+1398,C140,2023-06-01,2023-06-05,East,Fashion,Shirt,5,36877,Debit Card,Shipped
+1399,C002,2023-10-21,2023-10-29,North,Fashion,Jeans,3,14376,Net Banking,Returned
+1400,C132,2023-03-14,2023-03-18,South,Furniture,Cupboard,3,13235,Credit Card,Shipped
+1401,C146,2023-01-28,2023-02-07,West,Sports,Bat,3,44519,Credit Card,Shipped
+1402,C051,2023-10-25,2023-11-03,East,Fashion,Jeans,2,7056,UPI,Shipped
+1403,C050,2023-06-12,2023-06-21,West,Fashion,Dress,3,45946,COD,Shipped
+1404,C146,2023-07-06,2023-07-13,West,Furniture,Chair,3,16633,Debit Card,Delayed
+1405,C165,2023-08-12,2023-08-18,East,Furniture,Sofa,4,30833,Net Banking,Shipped
+1406,C079,2023-09-07,2023-09-17,North,Furniture,Cupboard,1,18890,Debit Card,Delayed
+1407,C051,2023-05-15,2023-05-18,North,Electronics,Camera,1,38634,COD,Shipped
+1408,C152,2023-04-19,2023-04-21,East,Sports,Gloves,4,43354,Debit Card,Shipped
+1409,C058,2023-10-29,2023-11-04,South,Groceries,Fruits,5,6434,Net Banking,Shipped
+1410,C003,2023-12-06,2023-12-11,South,Sports,Ball,4,10934,Debit Card,Shipped
+1411,C145,2023-12-04,2023-12-08,West,Fashion,Shirt,2,32458,Debit Card,Shipped
+1412,C095,2023-04-30,2023-05-02,South,Sports,Racket,4,31280,Net Banking,Delayed
+1413,C011,2023-11-29,2023-12-06,North,Sports,Racket,3,38421,COD,Shipped
+1414,C097,2023-12-01,2023-12-09,East,Sports,Bat,5,16987,Net Banking,Returned
+1415,C058,2023-09-22,2023-09-30,East,Fashion,Shoes,4,40097,Credit Card,Shipped
+1416,C036,2023-08-14,2023-08-18,South,Electronics,Camera,3,14361,Debit Card,Shipped
+1417,C093,2023-11-05,2023-11-08,South,Groceries,Milk,1,32056,Net Banking,Shipped
+1418,C152,2023-03-24,2023-04-01,North,Furniture,Chair,2,38084,COD,Shipped
+1419,C162,2023-09-20,2023-09-22,South,Electronics,Phone,3,12298,COD,Returned
+1420,C154,2023-10-16,2023-10-18,East,Electronics,Phone,4,40249,Net Banking,Delayed
+1421,C044,2023-04-23,2023-05-01,South,Sports,Ball,5,43730,COD,Shipped
+1422,C186,2023-12-18,2023-12-25,West,Sports,Gloves,1,15561,Net Banking,Shipped
+1423,C028,2023-01-09,2023-01-14,West,Furniture,Cupboard,1,12127,Net Banking,Returned
+1424,C154,2023-01-20,2023-01-30,North,Electronics,Headphones,2,40049,COD,Delayed
+1425,C199,2023-12-14,2023-12-22,West,Fashion,Shirt,5,28612,Debit Card,Returned
+1426,C124,2023-07-15,2023-07-22,North,Groceries,Oil,3,31769,Debit Card,Returned
+1427,C022,2023-05-26,2023-06-05,West,Fashion,Jeans,1,46974,Credit Card,Shipped
+1428,C031,2023-09-24,2023-09-26,West,Furniture,Sofa,4,24241,Credit Card,Shipped
+1429,C167,2023-10-27,2023-11-02,East,Sports,Shoes,5,24462,COD,Shipped
+1430,C175,2023-07-23,2023-07-28,West,Sports,Gloves,4,12212,UPI,Shipped
+1431,C124,2023-05-10,2023-05-16,East,Groceries,Oil,1,49508,Debit Card,Shipped
+1432,C180,2023-03-24,2023-03-27,South,Sports,Shoes,3,36582,COD,Shipped
+1433,C181,2023-01-27,2023-01-31,West,Electronics,Laptop,2,31411,COD,Shipped
+1434,C017,2023-05-15,2023-05-20,East,Electronics,Camera,1,47980,Net Banking,Returned
+1435,C103,2023-11-11,2023-11-21,East,Sports,Bat,2,42462,Net Banking,Shipped
+1436,C052,2023-12-03,2023-12-13,East,Furniture,Chair,5,33959,COD,Shipped
+1437,C158,2023-03-28,2023-03-30,East,Furniture,Chair,2,6191,UPI,Delayed
+1438,C091,2023-12-09,2023-12-17,West,Sports,Ball,5,1507,Credit Card,Returned
+1439,C141,2023-05-26,2023-06-05,East,Fashion,Jacket,2,40238,Debit Card,Shipped
+1440,C104,2023-10-22,2023-10-24,East,Furniture,Bed,5,7477,COD,Shipped
+1441,C076,2023-06-24,2023-06-27,East,Sports,Gloves,3,45994,Net Banking,Returned
+1442,C145,2023-09-05,2023-09-10,East,Groceries,Bread,5,2292,Net Banking,Shipped
+1443,C018,2023-07-15,2023-07-20,South,Fashion,Shoes,3,34349,COD,Shipped
+1444,C068,2023-05-08,2023-05-14,North,Groceries,Milk,1,36843,Debit Card,Shipped
+1445,C091,2023-04-22,2023-04-28,South,Furniture,Bed,2,15891,Debit Card,Delayed
+1446,C053,2023-04-28,2023-05-03,South,Sports,Racket,2,7491,Credit Card,Returned
+1447,C174,2023-12-06,2023-12-15,North,Sports,Bat,4,24826,COD,Shipped
+1448,C148,2023-05-21,2023-05-30,South,Sports,Racket,4,15055,COD,Shipped
+1449,C135,2023-08-05,2023-08-14,North,Sports,Racket,4,45479,Debit Card,Shipped
+1450,C031,2023-12-24,2024-01-03,West,Fashion,Shirt,1,44678,Debit Card,Shipped
+1451,C026,2023-06-16,2023-06-23,East,Furniture,Cupboard,3,16041,UPI,Shipped
+1452,C157,2023-06-25,2023-07-02,South,Groceries,Bread,2,27965,UPI,Shipped
+1453,C103,2023-05-24,2023-06-02,South,Sports,Ball,5,45458,Debit Card,Delayed
+1454,C185,2023-05-19,2023-05-24,West,Groceries,Oil,2,48901,Debit Card,Shipped
+1455,C003,2023-04-01,2023-04-09,West,Furniture,Cupboard,5,47722,UPI,Delayed
+1456,C077,2023-05-09,2023-05-19,North,Groceries,Rice,2,4434,Debit Card,Delayed
+1457,C122,2023-11-19,2023-11-22,West,Fashion,Jacket,3,24113,COD,Shipped
+1458,C066,2023-06-26,2023-06-28,West,Electronics,Tablet,5,13538,COD,Shipped
+1459,C167,2023-10-03,2023-10-07,East,Fashion,Jacket,5,32448,Net Banking,Delayed
+1460,C098,2023-11-11,2023-11-17,West,Furniture,Table,3,28144,COD,Shipped
+1461,C019,2023-02-10,2023-02-14,East,Furniture,Sofa,3,43295,UPI,Delayed
+1462,C155,2023-11-27,2023-12-05,East,Groceries,Milk,5,34640,Net Banking,Shipped
+1463,C048,2023-01-12,2023-01-16,South,Fashion,Shirt,2,11438,Net Banking,Shipped
+1464,C017,2023-08-31,2023-09-10,North,Electronics,Headphones,5,5955,Credit Card,Shipped
+1465,C040,2023-02-13,2023-02-21,East,Furniture,Table,3,29542,Debit Card,Shipped
+1466,C044,2023-01-15,2023-01-17,East,Fashion,Shoes,4,35927,UPI,Shipped
+1467,C035,2023-12-24,2024-01-03,South,Sports,Gloves,4,41856,COD,Shipped
+1468,C164,2023-11-24,2023-12-04,East,Fashion,Shoes,5,15385,Credit Card,Shipped
+1469,C094,2023-07-31,2023-08-06,South,Fashion,Shirt,1,34796,Debit Card,Shipped
+1470,C121,2023-10-01,2023-10-03,West,Groceries,Milk,1,28709,UPI,Shipped
+1471,C002,2023-10-08,2023-10-15,South,Groceries,Fruits,4,26370,Debit Card,Shipped
+1472,C189,2023-11-27,2023-12-05,West,Furniture,Sofa,1,28171,Debit Card,Shipped
+1473,C157,2023-12-22,2023-12-28,East,Sports,Racket,4,12820,Credit Card,Shipped
+1474,C075,2023-02-26,2023-03-07,West,Fashion,Dress,4,12806,UPI,Shipped
+1475,C013,2023-10-01,2023-10-03,South,Electronics,Tablet,3,8694,Net Banking,Delayed
+1476,C060,2023-02-16,2023-02-20,North,Groceries,Oil,3,28041,UPI,Delayed
+1477,C128,2023-07-10,2023-07-19,North,Fashion,Shirt,2,4172,UPI,Delayed
+1478,C019,2023-10-06,2023-10-15,South,Furniture,Sofa,4,1326,Credit Card,Returned
+1479,C183,2023-05-08,2023-05-16,West,Furniture,Chair,2,30701,Credit Card,Shipped
+1480,C054,2023-08-31,2023-09-08,East,Fashion,Jeans,1,49306,COD,Shipped
+1481,C065,2023-09-04,2023-09-10,South,Fashion,Shirt,2,7900,Debit Card,Shipped
+1482,C084,2023-01-08,2023-01-12,East,Sports,Bat,4,16431,Credit Card,Returned
+1483,C149,2023-12-20,2023-12-29,South,Fashion,Shirt,2,10834,Net Banking,Shipped
+1484,C159,2023-06-23,2023-06-25,North,Fashion,Jeans,5,7538,Debit Card,Shipped
+1485,C082,2023-10-13,2023-10-20,West,Furniture,Chair,4,23972,Debit Card,Shipped
+1486,C011,2023-09-06,2023-09-15,East,Sports,Shoes,2,37639,Debit Card,Shipped
+1487,C083,2023-08-28,2023-09-03,South,Electronics,Camera,2,29950,UPI,Delayed
+1488,C139,2023-07-07,2023-07-16,North,Sports,Shoes,2,1726,COD,Delayed
+1489,C199,2023-11-14,2023-11-19,East,Electronics,Camera,4,12943,COD,Shipped
+1490,C197,2023-10-10,2023-10-14,East,Fashion,Shoes,3,7739,Credit Card,Shipped
+1491,C018,2023-01-23,2023-01-27,South,Electronics,Phone,1,32309,Debit Card,Shipped
+1492,C147,2023-11-25,2023-12-03,West,Sports,Gloves,5,17273,Credit Card,Shipped
+1493,C156,2023-02-06,2023-02-08,South,Groceries,Rice,4,42372,Credit Card,Shipped
+1494,C191,2023-08-01,2023-08-08,North,Sports,Racket,5,3164,Credit Card,Delayed
+1495,C020,2023-04-21,2023-05-01,North,Electronics,Phone,5,25753,Debit Card,Shipped
+1496,C169,2023-05-08,2023-05-12,West,Electronics,Camera,3,44703,Net Banking,Delayed
+1497,C110,2023-02-23,2023-02-27,South,Sports,Shoes,5,22619,Debit Card,Shipped
+1498,C154,2023-08-15,2023-08-22,East,Sports,Racket,3,27523,Net Banking,Delayed
+1499,C083,2023-11-08,2023-11-13,South,Groceries,Fruits,3,24093,Net Banking,Shipped
+1500,C102,2023-01-01,2023-01-03,East,Sports,Bat,5,9352,UPI,Shipped
+1501,C057,2023-04-20,2023-04-27,North,Fashion,Dress,5,36959,COD,Returned
+1502,C040,2023-02-18,2023-02-20,West,Fashion,Jeans,2,17866,UPI,Delayed
+1503,C064,2023-04-30,2023-05-06,East,Electronics,Camera,4,37794,Debit Card,Delayed
+1504,C186,2023-06-16,2023-06-25,South,Groceries,Fruits,1,39509,UPI,Shipped
+1505,C148,2023-07-15,2023-07-18,North,Fashion,Jacket,4,27797,Credit Card,Delayed
+1506,C059,2023-12-01,2023-12-03,West,Electronics,Tablet,5,3198,UPI,Shipped
+1507,C039,2023-06-17,2023-06-27,South,Furniture,Chair,4,29703,COD,Shipped
+1508,C024,2023-04-24,2023-05-02,East,Groceries,Oil,2,22531,Credit Card,Shipped
+1509,C191,2023-01-26,2023-02-05,West,Fashion,Shirt,4,33387,Net Banking,Delayed
+1510,C034,2023-03-11,2023-03-20,South,Groceries,Bread,5,13351,COD,Shipped
+1511,C189,2023-09-26,2023-10-01,South,Electronics,Tablet,4,21695,COD,Shipped
+1512,C172,2023-07-31,2023-08-08,East,Fashion,Jeans,3,23078,COD,Shipped
+1513,C198,2023-06-06,2023-06-10,East,Sports,Shoes,5,10056,Net Banking,Shipped
+1514,C060,2023-04-13,2023-04-20,South,Electronics,Laptop,1,16428,COD,Returned
+1515,C074,2023-01-08,2023-01-15,North,Fashion,Shoes,4,1990,UPI,Shipped
+1516,C138,2023-04-19,2023-04-24,East,Sports,Shoes,5,48336,Debit Card,Shipped
+1517,C172,2023-01-10,2023-01-18,North,Fashion,Jeans,1,19113,Debit Card,Delayed
+1518,C159,2023-05-19,2023-05-21,West,Electronics,Laptop,4,43778,UPI,Shipped
+1519,C169,2023-07-04,2023-07-07,North,Fashion,Shoes,2,25449,COD,Returned
+1520,C026,2023-06-11,2023-06-20,North,Furniture,Table,5,30514,COD,Returned
+1521,C006,2023-01-21,2023-01-26,East,Fashion,Shoes,4,49284,Debit Card,Shipped
+1522,C176,2023-06-30,2023-07-07,East,Furniture,Cupboard,3,4563,UPI,Delayed
+1523,C008,2023-10-12,2023-10-18,South,Furniture,Sofa,4,43552,Debit Card,Shipped
+1524,C098,2023-09-24,2023-09-29,West,Furniture,Cupboard,2,28448,UPI,Returned
+1525,C085,2023-08-18,2023-08-28,South,Furniture,Table,5,35978,Debit Card,Delayed
+1526,C080,2023-12-19,2023-12-29,South,Groceries,Oil,5,10857,UPI,Shipped
+1527,C137,2023-03-02,2023-03-06,East,Furniture,Chair,3,27634,Net Banking,Shipped
+1528,C191,2023-11-23,2023-11-29,South,Furniture,Chair,2,12607,Credit Card,Delayed
+1529,C157,2023-11-12,2023-11-18,South,Sports,Ball,2,45547,Credit Card,Shipped
+1530,C177,2023-09-02,2023-09-06,West,Fashion,Jeans,4,32707,Net Banking,Shipped
+1531,C050,2023-04-26,2023-04-28,West,Electronics,Tablet,4,15085,Debit Card,Delayed
+1532,C017,2023-04-01,2023-04-10,West,Fashion,Shoes,2,28520,Net Banking,Delayed
+1533,C156,2023-07-14,2023-07-21,West,Sports,Gloves,5,35637,COD,Shipped
+1534,C181,2023-01-20,2023-01-30,North,Groceries,Bread,1,16603,COD,Shipped
+1535,C189,2023-01-21,2023-01-31,West,Sports,Bat,2,19582,Net Banking,Shipped
+1536,C078,2023-05-27,2023-06-05,South,Groceries,Milk,5,4074,COD,Returned
+1537,C119,2023-11-27,2023-12-06,North,Sports,Bat,2,38867,COD,Shipped
+1538,C106,2023-06-15,2023-06-24,North,Furniture,Bed,5,47203,Debit Card,Delayed
+1539,C024,2023-05-09,2023-05-16,South,Electronics,Laptop,1,46783,Net Banking,Shipped
+1540,C022,2023-09-26,2023-10-04,South,Groceries,Fruits,4,3377,Debit Card,Returned
+1541,C145,2023-12-04,2023-12-08,South,Furniture,Table,1,27997,UPI,Shipped
+1542,C197,2023-08-17,2023-08-23,South,Electronics,Phone,2,731,COD,Delayed
+1543,C004,2023-08-23,2023-09-01,West,Sports,Bat,5,32839,Debit Card,Shipped
+1544,C169,2023-09-01,2023-09-10,West,Groceries,Rice,5,39828,Credit Card,Shipped
+1545,C141,2023-05-23,2023-06-02,South,Electronics,Phone,2,4108,UPI,Shipped
+1546,C009,2023-12-08,2023-12-14,East,Electronics,Laptop,1,27825,Debit Card,Shipped
+1547,C073,2023-11-09,2023-11-19,South,Groceries,Fruits,3,2848,Credit Card,Delayed
+1548,C083,2023-07-08,2023-07-16,North,Groceries,Fruits,1,19691,Net Banking,Shipped
+1549,C178,2023-05-21,2023-05-28,West,Sports,Ball,2,40611,Credit Card,Shipped
+1550,C187,2023-11-19,2023-11-29,North,Groceries,Fruits,3,28487,COD,Delayed
+1551,C067,2023-09-27,2023-10-04,South,Sports,Gloves,4,34559,Net Banking,Shipped
+1552,C047,2023-11-09,2023-11-14,East,Furniture,Chair,1,2071,Net Banking,Shipped
+1553,C031,2023-04-17,2023-04-25,West,Electronics,Tablet,3,37227,Debit Card,Shipped
+1554,C052,2023-12-20,2023-12-26,East,Electronics,Tablet,3,33706,COD,Shipped
+1555,C002,2023-02-28,2023-03-07,East,Groceries,Fruits,5,2408,Debit Card,Shipped
+1556,C087,2023-12-11,2023-12-20,West,Electronics,Phone,4,10683,Net Banking,Delayed
+1557,C138,2023-06-21,2023-06-30,West,Electronics,Camera,3,37524,UPI,Shipped
+1558,C005,2023-04-17,2023-04-24,East,Electronics,Phone,3,2542,UPI,Returned
+1559,C161,2023-10-01,2023-10-05,West,Furniture,Cupboard,1,49752,UPI,Delayed
+1560,C081,2023-12-30,2024-01-01,East,Groceries,Rice,4,16074,UPI,Shipped
+1561,C078,2023-04-21,2023-05-01,East,Furniture,Chair,3,2950,Debit Card,Returned
+1562,C114,2023-09-17,2023-09-19,West,Sports,Ball,2,22789,Net Banking,Delayed
+1563,C135,2023-06-08,2023-06-15,South,Electronics,Camera,2,13947,Credit Card,Shipped
+1564,C183,2023-09-25,2023-09-28,North,Fashion,Shirt,5,6206,UPI,Shipped
+1565,C012,2023-02-22,2023-03-04,East,Electronics,Camera,3,42367,Debit Card,Shipped
+1566,C050,2023-05-27,2023-06-02,East,Groceries,Rice,3,10285,Debit Card,Shipped
+1567,C004,2023-11-15,2023-11-25,North,Furniture,Cupboard,3,36503,UPI,Shipped
+1568,C181,2023-05-26,2023-05-31,South,Electronics,Tablet,5,22699,COD,Shipped
+1569,C034,2023-01-15,2023-01-24,North,Electronics,Headphones,1,6143,Net Banking,Shipped
+1570,C181,2023-11-02,2023-11-11,East,Fashion,Jacket,2,47220,COD,Shipped
+1571,C194,2023-08-27,2023-08-31,North,Groceries,Rice,4,20841,Net Banking,Shipped
+1572,C058,2023-03-15,2023-03-21,East,Groceries,Oil,3,21783,Net Banking,Shipped
+1573,C017,2023-09-01,2023-09-04,East,Groceries,Bread,2,18998,UPI,Shipped
+1574,C033,2023-09-18,2023-09-21,West,Electronics,Tablet,5,43062,Credit Card,Delayed
+1575,C137,2023-08-25,2023-09-02,West,Furniture,Cupboard,2,36410,Debit Card,Returned
+1576,C099,2023-02-03,2023-02-10,South,Sports,Shoes,4,37672,UPI,Shipped
+1577,C061,2023-03-30,2023-04-02,West,Electronics,Camera,5,30837,UPI,Shipped
+1578,C114,2023-04-01,2023-04-07,West,Electronics,Camera,1,45425,COD,Delayed
+1579,C098,2023-06-17,2023-06-26,North,Electronics,Phone,2,38561,Credit Card,Delayed
+1580,C170,2023-03-18,2023-03-27,East,Groceries,Fruits,5,29805,Debit Card,Shipped
+1581,C082,2023-06-03,2023-06-09,West,Fashion,Shirt,5,1032,COD,Returned
+1582,C104,2023-03-07,2023-03-13,North,Fashion,Dress,1,555,COD,Delayed
+1583,C092,2023-02-26,2023-03-04,North,Furniture,Bed,5,26338,UPI,Delayed
+1584,C104,2023-07-15,2023-07-23,South,Furniture,Bed,2,12835,COD,Shipped
+1585,C093,2023-08-02,2023-08-06,East,Furniture,Table,1,5201,Credit Card,Shipped
+1586,C125,2023-12-03,2023-12-11,South,Electronics,Phone,4,30386,COD,Returned
+1587,C160,2023-04-03,2023-04-12,West,Sports,Shoes,4,23785,Debit Card,Shipped
+1588,C155,2023-01-04,2023-01-13,South,Sports,Racket,4,36293,COD,Shipped
+1589,C010,2023-10-18,2023-10-27,East,Electronics,Camera,4,45752,Credit Card,Shipped
+1590,C188,2023-09-27,2023-10-03,West,Sports,Bat,5,40481,Credit Card,Shipped
+1591,C162,2023-12-06,2023-12-09,East,Sports,Bat,3,35563,Credit Card,Shipped
+1592,C132,2023-08-29,2023-09-05,West,Fashion,Jacket,3,11477,Credit Card,Shipped
+1593,C153,2023-06-05,2023-06-11,North,Groceries,Fruits,2,38042,Credit Card,Shipped
+1594,C075,2023-11-16,2023-11-18,East,Groceries,Rice,2,33634,Credit Card,Delayed
+1595,C072,2023-05-10,2023-05-14,East,Fashion,Jacket,1,49090,Credit Card,Shipped
+1596,C152,2023-03-19,2023-03-28,East,Furniture,Sofa,2,32279,Debit Card,Delayed
+1597,C009,2023-06-25,2023-06-28,South,Sports,Ball,4,49832,Net Banking,Delayed
+1598,C061,2023-12-05,2023-12-14,South,Furniture,Cupboard,3,4060,UPI,Delayed
+1599,C030,2023-01-27,2023-01-31,West,Groceries,Bread,3,31712,COD,Shipped
+1600,C175,2023-12-28,2024-01-05,West,Fashion,Jeans,5,28990,Credit Card,Shipped
+1601,C115,2023-07-15,2023-07-22,North,Electronics,Camera,3,28797,COD,Returned
+1602,C070,2023-06-21,2023-06-27,East,Electronics,Tablet,5,26134,Net Banking,Delayed
+1603,C192,2023-05-04,2023-05-09,East,Furniture,Sofa,5,1193,Credit Card,Delayed
+1604,C004,2023-07-30,2023-08-02,North,Groceries,Milk,2,48030,UPI,Shipped
+1605,C009,2023-01-13,2023-01-16,North,Sports,Ball,5,42317,Credit Card,Delayed
+1606,C031,2023-02-14,2023-02-18,West,Sports,Ball,1,46090,Debit Card,Shipped
+1607,C120,2023-12-05,2023-12-08,West,Fashion,Shoes,3,17364,Debit Card,Delayed
+1608,C071,2023-02-01,2023-02-09,West,Fashion,Shirt,3,17845,Debit Card,Shipped
+1609,C126,2023-04-13,2023-04-21,South,Groceries,Rice,2,35930,Net Banking,Shipped
+1610,C165,2023-02-24,2023-03-05,East,Electronics,Laptop,1,5114,COD,Delayed
+1611,C199,2023-08-17,2023-08-19,West,Furniture,Chair,1,44055,Net Banking,Shipped
+1612,C180,2023-06-18,2023-06-26,North,Sports,Shoes,4,29077,Net Banking,Delayed
+1613,C200,2023-02-05,2023-02-15,South,Electronics,Headphones,4,8443,COD,Shipped
+1614,C092,2023-06-20,2023-06-26,West,Electronics,Laptop,3,35537,UPI,Shipped
+1615,C118,2023-05-29,2023-06-03,South,Sports,Bat,4,43801,Debit Card,Shipped
+1616,C100,2023-02-24,2023-03-03,West,Electronics,Headphones,2,9671,Credit Card,Shipped
+1617,C185,2023-10-31,2023-11-05,West,Groceries,Rice,5,42666,UPI,Shipped
+1618,C116,2023-01-09,2023-01-11,East,Electronics,Tablet,1,27075,Credit Card,Shipped
+1619,C168,2023-12-08,2023-12-18,West,Sports,Ball,5,15768,Credit Card,Shipped
+1620,C037,2023-09-08,2023-09-10,West,Sports,Bat,2,46460,Debit Card,Shipped
+1621,C162,2023-01-26,2023-02-01,North,Groceries,Fruits,2,39234,Credit Card,Delayed
+1622,C028,2023-02-28,2023-03-09,South,Electronics,Phone,4,22608,Net Banking,Shipped
+1623,C176,2023-10-22,2023-11-01,South,Fashion,Jeans,1,39368,Debit Card,Shipped
+1624,C031,2023-05-21,2023-05-25,West,Furniture,Sofa,5,11313,Net Banking,Shipped
+1625,C149,2023-01-21,2023-01-25,North,Sports,Shoes,2,1524,Net Banking,Shipped
+1626,C002,2023-04-02,2023-04-05,East,Groceries,Bread,2,14010,Debit Card,Shipped
+1627,C134,2023-08-19,2023-08-27,South,Furniture,Cupboard,1,39577,Debit Card,Delayed
+1628,C157,2023-02-15,2023-02-21,East,Groceries,Rice,5,15942,Debit Card,Shipped
+1629,C136,2023-02-18,2023-02-25,South,Groceries,Oil,3,3977,Debit Card,Shipped
+1630,C039,2023-12-17,2023-12-26,West,Furniture,Table,1,4040,UPI,Shipped
+1631,C112,2023-05-09,2023-05-16,West,Electronics,Laptop,1,35716,Debit Card,Shipped
+1632,C008,2023-09-06,2023-09-16,North,Electronics,Phone,4,39343,COD,Shipped
+1633,C051,2023-12-13,2023-12-20,South,Electronics,Tablet,2,6926,Debit Card,Delayed
+1634,C052,2023-07-12,2023-07-17,North,Groceries,Fruits,4,4061,Net Banking,Shipped
+1635,C157,2023-08-21,2023-08-25,West,Fashion,Jeans,4,47674,Debit Card,Shipped
+1636,C070,2023-04-14,2023-04-21,South,Electronics,Camera,1,18889,Debit Card,Shipped
+1637,C120,2023-08-23,2023-08-31,South,Fashion,Jeans,3,40059,Debit Card,Delayed
+1638,C164,2023-11-10,2023-11-14,South,Electronics,Headphones,5,32561,Debit Card,Shipped
+1639,C119,2023-05-23,2023-05-25,West,Furniture,Table,3,28958,COD,Shipped
+1640,C152,2023-03-18,2023-03-20,West,Electronics,Laptop,4,48569,COD,Shipped
+1641,C136,2023-07-21,2023-07-30,North,Groceries,Bread,2,5945,COD,Delayed
+1642,C178,2023-07-28,2023-08-02,South,Fashion,Jacket,2,42943,Credit Card,Shipped
+1643,C172,2023-06-06,2023-06-10,West,Sports,Gloves,1,30308,Net Banking,Delayed
+1644,C181,2023-07-27,2023-07-31,East,Groceries,Rice,1,25723,UPI,Shipped
+1645,C076,2023-08-07,2023-08-13,South,Electronics,Camera,3,48718,Credit Card,Shipped
+1646,C173,2023-07-06,2023-07-08,North,Groceries,Milk,4,41075,Credit Card,Shipped
+1647,C045,2023-11-28,2023-12-08,North,Sports,Ball,2,22449,Debit Card,Shipped
+1648,C167,2023-09-02,2023-09-07,South,Fashion,Jacket,3,33501,Net Banking,Shipped
+1649,C017,2023-07-10,2023-07-17,West,Groceries,Fruits,5,8541,Net Banking,Delayed
+1650,C174,2023-09-30,2023-10-06,West,Sports,Racket,1,12843,Net Banking,Shipped
+1651,C101,2023-04-02,2023-04-08,North,Electronics,Phone,3,7841,Debit Card,Shipped
+1652,C053,2023-09-24,2023-09-26,East,Groceries,Fruits,2,31557,UPI,Shipped
+1653,C189,2023-11-27,2023-11-29,East,Furniture,Chair,1,15725,COD,Shipped
+1654,C106,2023-10-24,2023-10-31,East,Groceries,Fruits,5,36444,Net Banking,Shipped
+1655,C146,2023-03-09,2023-03-15,South,Fashion,Jeans,4,24872,UPI,Delayed
+1656,C013,2023-03-17,2023-03-24,East,Groceries,Oil,5,11037,COD,Shipped
+1657,C045,2023-12-29,2024-01-02,South,Furniture,Chair,1,21250,COD,Shipped
+1658,C067,2023-07-09,2023-07-13,South,Sports,Bat,3,23034,Debit Card,Shipped
+1659,C139,2023-03-25,2023-04-04,East,Electronics,Laptop,4,33229,Debit Card,Returned
+1660,C082,2023-03-21,2023-03-23,East,Fashion,Shoes,3,49924,COD,Shipped
+1661,C145,2023-08-15,2023-08-22,North,Groceries,Rice,2,44933,COD,Shipped
+1662,C007,2023-07-25,2023-07-30,West,Fashion,Shirt,3,4106,COD,Shipped
+1663,C150,2023-09-27,2023-10-02,East,Furniture,Chair,1,35785,Net Banking,Shipped
+1664,C023,2023-09-20,2023-09-28,South,Groceries,Milk,5,40154,COD,Returned
+1665,C171,2023-07-04,2023-07-12,South,Groceries,Milk,4,24933,Credit Card,Shipped
+1666,C090,2023-06-07,2023-06-16,North,Furniture,Bed,4,29499,UPI,Shipped
+1667,C187,2023-08-06,2023-08-14,South,Sports,Gloves,1,9913,Debit Card,Shipped
+1668,C135,2023-06-21,2023-06-24,West,Electronics,Laptop,4,42364,UPI,Shipped
+1669,C143,2023-08-25,2023-08-29,South,Furniture,Bed,3,36798,Net Banking,Shipped
+1670,C078,2023-10-27,2023-11-02,West,Sports,Shoes,2,2258,Credit Card,Shipped
+1671,C077,2023-11-24,2023-12-03,North,Fashion,Shoes,2,32736,Debit Card,Shipped
+1672,C196,2023-05-22,2023-05-31,North,Sports,Racket,5,31989,COD,Shipped
+1673,C067,2023-11-18,2023-11-27,North,Fashion,Dress,5,1649,UPI,Shipped
+1674,C015,2023-03-16,2023-03-23,West,Furniture,Sofa,2,3966,UPI,Shipped
+1675,C163,2023-07-02,2023-07-04,East,Fashion,Dress,1,34176,Debit Card,Delayed
+1676,C047,2023-02-18,2023-02-22,East,Fashion,Jacket,3,45421,UPI,Shipped
+1677,C149,2023-06-30,2023-07-04,North,Furniture,Cupboard,3,24945,Net Banking,Shipped
+1678,C042,2023-02-22,2023-02-27,South,Sports,Ball,2,37112,COD,Shipped
+1679,C135,2023-09-30,2023-10-10,North,Groceries,Bread,1,8139,Debit Card,Returned
+1680,C123,2023-06-28,2023-07-04,East,Furniture,Bed,5,34783,UPI,Shipped
+1681,C078,2023-01-15,2023-01-18,South,Furniture,Table,2,20647,Debit Card,Shipped
+1682,C021,2023-08-06,2023-08-09,North,Electronics,Headphones,4,3286,Debit Card,Shipped
+1683,C169,2023-09-20,2023-09-22,West,Electronics,Tablet,1,4841,UPI,Shipped
+1684,C194,2023-02-19,2023-02-22,South,Sports,Ball,2,44448,UPI,Shipped
+1685,C038,2023-05-23,2023-05-30,East,Furniture,Cupboard,5,16348,COD,Shipped
+1686,C026,2023-10-24,2023-10-26,South,Furniture,Sofa,2,49915,COD,Shipped
+1687,C186,2023-02-20,2023-02-25,West,Fashion,Dress,2,29313,Credit Card,Shipped
+1688,C091,2023-07-14,2023-07-22,South,Sports,Ball,4,7895,UPI,Shipped
+1689,C029,2023-09-24,2023-09-28,West,Fashion,Jacket,5,47825,Credit Card,Shipped
+1690,C127,2023-03-01,2023-03-09,East,Groceries,Fruits,3,45526,Net Banking,Shipped
+1691,C105,2023-05-29,2023-06-06,South,Electronics,Headphones,3,12250,Credit Card,Returned
+1692,C126,2023-12-11,2023-12-14,West,Groceries,Fruits,1,8313,Debit Card,Shipped
+1693,C178,2023-10-30,2023-11-02,South,Electronics,Tablet,2,22692,Debit Card,Shipped
+1694,C104,2023-03-04,2023-03-09,West,Groceries,Milk,5,39405,UPI,Delayed
+1695,C165,2023-07-24,2023-07-31,West,Sports,Shoes,4,34016,UPI,Shipped
+1696,C117,2023-02-25,2023-02-28,East,Groceries,Bread,2,41680,Debit Card,Shipped
+1697,C189,2023-01-28,2023-01-31,West,Electronics,Phone,4,40122,UPI,Shipped
+1698,C160,2023-11-16,2023-11-19,North,Sports,Shoes,4,13733,UPI,Shipped
+1699,C126,2023-09-16,2023-09-22,East,Sports,Gloves,1,2570,Net Banking,Delayed
+1700,C031,2023-07-16,2023-07-25,East,Groceries,Bread,4,2858,Credit Card,Shipped
+1701,C169,2023-06-05,2023-06-09,West,Groceries,Oil,3,47405,Net Banking,Shipped
+1702,C029,2023-10-19,2023-10-28,West,Groceries,Fruits,2,33706,Credit Card,Shipped
+1703,C127,2023-10-30,2023-11-07,East,Fashion,Jacket,1,2344,COD,Shipped
+1704,C094,2023-06-28,2023-06-30,East,Groceries,Rice,4,23119,UPI,Shipped
+1705,C015,2023-12-05,2023-12-10,South,Furniture,Sofa,5,6066,Credit Card,Delayed
+1706,C030,2023-06-22,2023-06-26,North,Sports,Racket,1,30706,Net Banking,Shipped
+1707,C108,2023-05-17,2023-05-19,West,Sports,Bat,3,25255,COD,Shipped
+1708,C147,2023-02-20,2023-03-01,North,Furniture,Sofa,4,33449,UPI,Shipped
+1709,C077,2023-07-06,2023-07-14,South,Groceries,Rice,5,14529,UPI,Shipped
+1710,C077,2023-10-21,2023-10-29,South,Sports,Bat,5,6708,COD,Shipped
+1711,C018,2023-10-18,2023-10-28,West,Groceries,Oil,3,5524,UPI,Shipped
+1712,C077,2023-08-10,2023-08-20,East,Furniture,Bed,4,16966,COD,Shipped
+1713,C172,2023-10-08,2023-10-12,North,Sports,Ball,5,33215,Debit Card,Shipped
+1714,C191,2023-08-28,2023-09-03,West,Sports,Bat,5,13649,UPI,Shipped
+1715,C062,2023-03-19,2023-03-25,West,Groceries,Milk,1,42045,Debit Card,Delayed
+1716,C069,2023-05-27,2023-05-31,East,Sports,Ball,4,16129,Credit Card,Shipped
+1717,C008,2023-05-06,2023-05-12,West,Groceries,Fruits,4,28157,Credit Card,Shipped
+1718,C070,2023-03-11,2023-03-13,East,Fashion,Dress,2,42724,Credit Card,Returned
+1719,C125,2023-01-11,2023-01-13,North,Fashion,Dress,3,4666,Net Banking,Delayed
+1720,C172,2023-12-03,2023-12-06,West,Furniture,Table,1,37919,COD,Returned
+1721,C134,2023-12-07,2023-12-17,East,Groceries,Rice,2,39809,Credit Card,Delayed
+1722,C081,2023-06-18,2023-06-26,South,Groceries,Oil,2,7500,Debit Card,Shipped
+1723,C071,2023-08-14,2023-08-22,East,Sports,Bat,4,35461,UPI,Shipped
+1724,C029,2023-06-12,2023-06-22,West,Groceries,Oil,3,9996,UPI,Shipped
+1725,C095,2023-06-07,2023-06-09,North,Electronics,Phone,3,36723,Net Banking,Shipped
+1726,C180,2023-07-05,2023-07-08,South,Groceries,Bread,1,26254,UPI,Shipped
+1727,C194,2023-05-01,2023-05-07,South,Furniture,Bed,3,42733,Net Banking,Delayed
+1728,C071,2023-02-11,2023-02-20,West,Groceries,Milk,4,7079,Debit Card,Shipped
+1729,C130,2023-02-03,2023-02-10,West,Sports,Gloves,3,30204,Credit Card,Delayed
+1730,C165,2023-11-25,2023-11-29,West,Furniture,Chair,4,13612,UPI,Shipped
+1731,C022,2023-02-26,2023-03-02,South,Sports,Ball,5,45441,Net Banking,Delayed
+1732,C082,2023-08-20,2023-08-29,South,Fashion,Jeans,5,21968,UPI,Shipped
+1733,C107,2023-07-08,2023-07-12,West,Groceries,Fruits,2,1858,Credit Card,Returned
+1734,C166,2023-11-10,2023-11-15,North,Groceries,Oil,3,46457,Debit Card,Shipped
+1735,C159,2023-08-08,2023-08-14,South,Electronics,Tablet,2,37674,Credit Card,Shipped
+1736,C135,2023-08-11,2023-08-20,West,Electronics,Phone,2,12987,UPI,Shipped
+1737,C127,2023-07-15,2023-07-19,West,Furniture,Cupboard,2,19044,Debit Card,Shipped
+1738,C105,2023-03-16,2023-03-18,East,Fashion,Jeans,5,30055,Debit Card,Shipped
+1739,C176,2023-11-28,2023-12-07,North,Electronics,Headphones,2,21684,Net Banking,Shipped
+1740,C183,2023-07-16,2023-07-24,East,Electronics,Laptop,5,4350,Credit Card,Shipped
+1741,C061,2023-08-30,2023-09-06,North,Electronics,Tablet,5,41109,Net Banking,Shipped
+1742,C102,2023-12-10,2023-12-17,South,Sports,Bat,5,12255,UPI,Shipped
+1743,C127,2023-06-23,2023-07-02,South,Electronics,Tablet,5,28872,Debit Card,Shipped
+1744,C081,2023-01-23,2023-01-27,West,Fashion,Jacket,4,19041,UPI,Shipped
+1745,C195,2023-05-16,2023-05-26,East,Groceries,Oil,3,48791,Net Banking,Delayed
+1746,C039,2023-10-12,2023-10-21,North,Furniture,Table,1,15564,Debit Card,Shipped
+1747,C067,2023-03-25,2023-04-03,West,Electronics,Headphones,1,29435,UPI,Returned
+1748,C144,2023-09-06,2023-09-15,West,Electronics,Phone,1,23411,Credit Card,Shipped
+1749,C073,2023-04-03,2023-04-07,East,Sports,Gloves,2,38743,Credit Card,Shipped
+1750,C147,2023-04-03,2023-04-11,North,Furniture,Bed,1,22038,Credit Card,Shipped
+1751,C175,2023-03-04,2023-03-12,East,Sports,Bat,3,10577,Credit Card,Shipped
+1752,C182,2023-12-04,2023-12-13,West,Fashion,Dress,1,22089,Credit Card,Shipped
+1753,C116,2023-06-16,2023-06-20,South,Electronics,Tablet,3,4139,Credit Card,Shipped
+1754,C155,2023-07-15,2023-07-18,West,Fashion,Jeans,2,26643,Credit Card,Shipped
+1755,C054,2023-03-25,2023-04-02,West,Fashion,Jeans,1,20065,Net Banking,Delayed
+1756,C189,2023-06-08,2023-06-12,East,Electronics,Tablet,5,13598,Net Banking,Shipped
+1757,C100,2023-09-01,2023-09-07,West,Electronics,Headphones,3,40730,Debit Card,Shipped
+1758,C110,2023-02-17,2023-02-19,East,Groceries,Oil,2,32961,COD,Shipped
+1759,C135,2023-02-12,2023-02-18,West,Groceries,Rice,4,20186,Debit Card,Returned
+1760,C176,2023-06-03,2023-06-08,West,Fashion,Dress,1,36609,Credit Card,Returned
+1761,C132,2023-02-25,2023-03-07,West,Groceries,Rice,4,43809,COD,Delayed
+1762,C091,2023-05-11,2023-05-14,North,Electronics,Headphones,2,12441,Net Banking,Shipped
+1763,C107,2023-12-27,2024-01-02,East,Sports,Shoes,4,41382,UPI,Shipped
+1764,C048,2023-04-19,2023-04-23,North,Sports,Racket,1,28929,COD,Shipped
+1765,C102,2023-03-01,2023-03-03,South,Groceries,Bread,4,43604,COD,Delayed
+1766,C078,2023-11-13,2023-11-20,West,Fashion,Shirt,2,9354,Credit Card,Shipped
+1767,C005,2023-12-23,2023-12-28,North,Furniture,Bed,2,43081,Debit Card,Shipped
+1768,C161,2023-10-03,2023-10-08,North,Fashion,Shoes,2,31563,Net Banking,Shipped
+1769,C043,2023-03-20,2023-03-29,West,Groceries,Rice,4,38853,Debit Card,Shipped
+1770,C146,2023-07-20,2023-07-22,East,Electronics,Laptop,4,27742,Net Banking,Delayed
+1771,C153,2023-10-11,2023-10-17,North,Groceries,Bread,4,34143,COD,Delayed
+1772,C174,2023-09-07,2023-09-12,North,Sports,Bat,4,38275,UPI,Shipped
+1773,C069,2023-11-28,2023-12-06,West,Electronics,Headphones,5,42848,UPI,Shipped
+1774,C112,2023-01-11,2023-01-15,East,Furniture,Bed,3,29212,Debit Card,Shipped
+1775,C151,2023-12-17,2023-12-24,West,Furniture,Sofa,4,27819,UPI,Delayed
+1776,C042,2023-11-15,2023-11-20,East,Electronics,Headphones,2,11856,Debit Card,Shipped
+1777,C126,2023-02-21,2023-03-01,West,Fashion,Jeans,2,36992,Credit Card,Returned
+1778,C092,2023-05-14,2023-05-21,South,Furniture,Cupboard,1,4672,UPI,Shipped
+1779,C159,2023-04-27,2023-04-30,South,Groceries,Milk,3,23781,Credit Card,Delayed
+1780,C143,2023-05-17,2023-05-21,North,Electronics,Headphones,4,7769,Credit Card,Delayed
+1781,C157,2023-02-22,2023-03-04,North,Sports,Bat,2,41782,Credit Card,Delayed
+1782,C093,2023-03-22,2023-03-28,West,Sports,Shoes,1,10611,UPI,Shipped
+1783,C036,2023-03-04,2023-03-09,West,Groceries,Rice,2,31542,UPI,Shipped
+1784,C044,2023-02-13,2023-02-19,East,Groceries,Milk,2,10435,COD,Shipped
+1785,C059,2023-03-12,2023-03-20,West,Groceries,Bread,5,45208,UPI,Returned
+1786,C114,2023-03-16,2023-03-18,North,Electronics,Tablet,3,26822,Debit Card,Shipped
+1787,C101,2023-01-19,2023-01-23,North,Sports,Racket,4,26845,COD,Delayed
+1788,C185,2023-06-10,2023-06-17,North,Fashion,Dress,5,10124,Net Banking,Shipped
+1789,C053,2023-10-06,2023-10-15,East,Groceries,Oil,3,6023,Credit Card,Shipped
+1790,C100,2023-03-06,2023-03-16,East,Furniture,Chair,5,36661,UPI,Shipped
+1791,C194,2023-11-22,2023-11-26,North,Electronics,Camera,5,17453,Debit Card,Delayed
+1792,C078,2023-08-05,2023-08-15,North,Electronics,Tablet,3,41590,COD,Shipped
+1793,C013,2023-11-30,2023-12-03,West,Fashion,Dress,1,30197,UPI,Returned
+1794,C191,2023-10-25,2023-11-04,South,Fashion,Jacket,3,44207,COD,Shipped
+1795,C183,2023-07-13,2023-07-23,South,Electronics,Tablet,5,38666,Debit Card,Delayed
+1796,C093,2023-08-21,2023-08-24,South,Groceries,Bread,1,6545,Credit Card,Shipped
+1797,C034,2023-09-01,2023-09-06,West,Electronics,Tablet,5,26894,COD,Shipped
+1798,C200,2023-07-22,2023-07-28,West,Groceries,Bread,4,48453,Net Banking,Delayed
+1799,C037,2023-09-16,2023-09-20,West,Groceries,Oil,5,35177,Credit Card,Shipped
+1800,C117,2023-08-31,2023-09-02,South,Sports,Racket,1,39926,Net Banking,Shipped
+1801,C095,2023-10-20,2023-10-26,North,Sports,Ball,1,24844,UPI,Returned
+1802,C078,2023-05-31,2023-06-09,North,Furniture,Table,5,28140,Credit Card,Returned
+1803,C079,2023-05-26,2023-05-31,South,Groceries,Rice,1,36383,UPI,Shipped
+1804,C012,2023-08-02,2023-08-11,East,Sports,Shoes,3,25227,Net Banking,Delayed
+1805,C156,2023-03-09,2023-03-13,West,Groceries,Bread,2,48201,UPI,Shipped
+1806,C160,2023-12-07,2023-12-15,West,Furniture,Bed,3,35954,Credit Card,Returned
+1807,C114,2023-05-23,2023-05-26,South,Electronics,Camera,3,37268,Credit Card,Shipped
+1808,C022,2023-04-09,2023-04-19,North,Sports,Gloves,2,49688,Net Banking,Shipped
+1809,C005,2023-03-03,2023-03-13,South,Electronics,Tablet,2,16575,COD,Shipped
+1810,C137,2023-11-07,2023-11-14,West,Sports,Bat,4,2024,UPI,Shipped
+1811,C107,2023-01-13,2023-01-23,East,Groceries,Milk,1,8013,Credit Card,Shipped
+1812,C074,2023-03-15,2023-03-19,East,Electronics,Phone,3,27191,Debit Card,Shipped
+1813,C084,2023-04-03,2023-04-05,North,Fashion,Shoes,1,21474,Debit Card,Shipped
+1814,C083,2023-05-13,2023-05-21,North,Electronics,Phone,2,49791,COD,Shipped
+1815,C127,2023-09-18,2023-09-28,West,Electronics,Tablet,1,21362,Net Banking,Shipped
+1816,C017,2023-09-05,2023-09-07,West,Furniture,Chair,3,36811,COD,Shipped
+1817,C064,2023-10-12,2023-10-16,East,Sports,Shoes,4,5999,COD,Shipped
+1818,C037,2023-07-11,2023-07-21,South,Furniture,Cupboard,4,36882,Net Banking,Shipped
+1819,C119,2023-11-14,2023-11-20,South,Electronics,Laptop,4,18411,COD,Shipped
+1820,C175,2023-07-14,2023-07-21,South,Sports,Gloves,3,3480,Debit Card,Delayed
+1821,C145,2023-02-05,2023-02-11,North,Groceries,Rice,2,48018,COD,Returned
+1822,C111,2023-04-18,2023-04-28,East,Fashion,Jacket,4,18392,Debit Card,Shipped
+1823,C083,2023-06-24,2023-06-29,West,Sports,Racket,1,45840,Debit Card,Shipped
+1824,C001,2023-11-08,2023-11-17,North,Electronics,Phone,4,36924,Net Banking,Delayed
+1825,C138,2023-02-11,2023-02-14,North,Groceries,Rice,3,25166,COD,Shipped
+1826,C046,2023-12-23,2023-12-25,North,Groceries,Milk,2,29635,Credit Card,Shipped
+1827,C006,2023-05-24,2023-05-31,South,Electronics,Camera,3,47542,Debit Card,Shipped
+1828,C127,2023-07-05,2023-07-07,East,Groceries,Fruits,2,967,Debit Card,Returned
+1829,C164,2023-07-22,2023-07-25,East,Sports,Gloves,4,11672,COD,Shipped
+1830,C190,2023-10-17,2023-10-21,North,Sports,Ball,1,8851,UPI,Returned
+1831,C059,2023-09-25,2023-10-01,South,Electronics,Camera,5,17075,COD,Delayed
+1832,C001,2023-08-07,2023-08-09,East,Groceries,Bread,3,8476,COD,Shipped
+1833,C093,2023-09-22,2023-09-24,South,Electronics,Tablet,4,35392,Net Banking,Shipped
+1834,C101,2023-04-10,2023-04-17,North,Sports,Bat,2,45690,Net Banking,Returned
+1835,C064,2023-04-11,2023-04-15,East,Fashion,Shirt,1,2326,Net Banking,Shipped
+1836,C007,2023-10-31,2023-11-07,East,Furniture,Chair,4,16121,UPI,Delayed
+1837,C086,2023-09-24,2023-09-29,North,Sports,Gloves,4,6769,Net Banking,Shipped
+1838,C022,2023-02-01,2023-02-03,West,Fashion,Shirt,2,4563,Net Banking,Shipped
+1839,C157,2023-11-17,2023-11-25,North,Electronics,Laptop,5,3921,UPI,Delayed
+1840,C103,2023-02-19,2023-02-27,South,Sports,Gloves,1,30214,Net Banking,Shipped
+1841,C110,2023-11-14,2023-11-17,East,Electronics,Headphones,5,22008,COD,Shipped
+1842,C027,2023-01-07,2023-01-10,South,Sports,Ball,5,17295,UPI,Shipped
+1843,C186,2023-11-14,2023-11-23,South,Furniture,Table,1,4464,Debit Card,Shipped
+1844,C112,2023-09-20,2023-09-27,East,Sports,Gloves,2,10160,Net Banking,Shipped
+1845,C088,2023-05-30,2023-06-06,North,Sports,Gloves,2,4256,Debit Card,Shipped
+1846,C144,2023-01-28,2023-02-05,East,Furniture,Table,2,4982,UPI,Shipped
+1847,C122,2023-12-22,2023-12-31,East,Sports,Gloves,3,40876,UPI,Shipped
+1848,C042,2023-02-23,2023-03-04,North,Groceries,Oil,1,42362,Debit Card,Shipped
+1849,C120,2023-11-16,2023-11-21,South,Groceries,Milk,4,13955,Net Banking,Shipped
+1850,C002,2023-07-05,2023-07-07,North,Fashion,Shirt,5,8049,Debit Card,Shipped
+1851,C050,2023-11-20,2023-11-27,North,Electronics,Phone,2,19118,Debit Card,Shipped
+1852,C068,2023-03-31,2023-04-07,South,Furniture,Table,1,12039,UPI,Returned
+1853,C006,2023-12-13,2023-12-17,West,Electronics,Tablet,2,20493,Net Banking,Shipped
+1854,C096,2023-12-05,2023-12-09,West,Electronics,Laptop,2,9071,Debit Card,Shipped
+1855,C097,2023-12-22,2023-12-29,East,Sports,Shoes,2,3527,COD,Shipped
+1856,C138,2023-05-31,2023-06-04,East,Furniture,Chair,3,8787,COD,Returned
+1857,C126,2023-04-18,2023-04-21,West,Sports,Bat,2,33832,Net Banking,Delayed
+1858,C166,2023-09-18,2023-09-25,West,Sports,Shoes,2,21591,UPI,Shipped
+1859,C124,2023-09-11,2023-09-20,East,Sports,Shoes,5,43081,Credit Card,Shipped
+1860,C052,2023-08-20,2023-08-25,West,Furniture,Sofa,4,25212,COD,Shipped
+1861,C096,2023-05-11,2023-05-21,North,Furniture,Chair,3,29631,COD,Shipped
+1862,C150,2023-01-22,2023-01-31,East,Groceries,Bread,4,28844,Net Banking,Shipped
+1863,C128,2023-06-12,2023-06-18,West,Electronics,Phone,4,15821,UPI,Shipped
+1864,C092,2023-02-12,2023-02-18,North,Fashion,Jeans,1,8271,Credit Card,Shipped
+1865,C140,2023-04-13,2023-04-20,South,Fashion,Jacket,3,49338,UPI,Shipped
+1866,C155,2023-03-12,2023-03-22,East,Electronics,Tablet,3,23216,Net Banking,Returned
+1867,C149,2023-12-02,2023-12-04,West,Sports,Ball,4,15414,Debit Card,Delayed
+1868,C054,2023-08-31,2023-09-05,West,Groceries,Milk,1,21017,Debit Card,Shipped
+1869,C179,2023-08-02,2023-08-07,West,Groceries,Fruits,1,25056,Debit Card,Shipped
+1870,C033,2023-06-06,2023-06-08,West,Fashion,Jacket,2,27969,Net Banking,Shipped
+1871,C104,2023-12-20,2023-12-30,East,Fashion,Dress,1,37696,Credit Card,Returned
+1872,C040,2023-06-19,2023-06-27,West,Furniture,Bed,1,35528,Net Banking,Shipped
+1873,C028,2023-06-18,2023-06-27,East,Electronics,Phone,1,44729,COD,Shipped
+1874,C177,2023-11-05,2023-11-14,North,Furniture,Table,1,25789,UPI,Shipped
+1875,C075,2023-12-04,2023-12-14,North,Groceries,Rice,3,34482,Credit Card,Shipped
+1876,C106,2023-07-20,2023-07-24,North,Furniture,Cupboard,4,31842,Credit Card,Shipped
+1877,C053,2023-03-08,2023-03-13,East,Groceries,Bread,2,40064,COD,Returned
+1878,C151,2023-04-14,2023-04-24,West,Fashion,Jeans,1,9851,Net Banking,Shipped
+1879,C103,2023-11-06,2023-11-11,East,Sports,Shoes,4,30823,COD,Shipped
+1880,C024,2023-05-28,2023-06-06,East,Fashion,Shoes,5,11977,Net Banking,Shipped
+1881,C159,2023-08-10,2023-08-19,West,Furniture,Cupboard,1,26291,Credit Card,Shipped
+1882,C041,2023-05-21,2023-05-31,East,Electronics,Phone,4,27453,COD,Shipped
+1883,C095,2023-02-09,2023-02-12,East,Groceries,Bread,2,17065,Debit Card,Shipped
+1884,C119,2023-01-14,2023-01-17,West,Groceries,Milk,4,13240,Net Banking,Shipped
+1885,C065,2023-02-28,2023-03-04,East,Groceries,Bread,4,4971,Credit Card,Shipped
+1886,C063,2024-01-01,2024-01-10,South,Groceries,Milk,2,11679,Credit Card,Shipped
+1887,C046,2023-05-31,2023-06-03,West,Furniture,Chair,1,44892,UPI,Shipped
+1888,C092,2023-04-02,2023-04-07,North,Sports,Ball,4,46161,Credit Card,Delayed
+1889,C134,2023-11-25,2023-11-28,West,Fashion,Shoes,1,39703,Credit Card,Shipped
+1890,C097,2023-04-14,2023-04-19,East,Furniture,Table,1,1551,Net Banking,Shipped
+1891,C004,2023-06-22,2023-06-27,North,Furniture,Chair,2,47948,Debit Card,Shipped
+1892,C132,2023-02-25,2023-03-04,East,Sports,Ball,5,14073,COD,Shipped
+1893,C110,2023-03-03,2023-03-08,South,Electronics,Tablet,3,11878,Credit Card,Shipped
+1894,C081,2023-01-07,2023-01-15,South,Groceries,Oil,1,43620,UPI,Shipped
+1895,C095,2023-01-23,2023-01-26,South,Groceries,Milk,5,33240,Credit Card,Delayed
+1896,C146,2023-03-29,2023-04-04,North,Sports,Racket,4,44926,Debit Card,Shipped
+1897,C163,2023-12-19,2023-12-26,West,Electronics,Tablet,1,40380,COD,Shipped
+1898,C131,2023-11-24,2023-11-29,North,Furniture,Chair,5,8630,UPI,Shipped
+1899,C110,2023-05-05,2023-05-08,North,Furniture,Sofa,4,19938,Debit Card,Shipped
+1900,C053,2023-11-25,2023-11-27,South,Sports,Shoes,3,9299,UPI,Shipped
+1901,C195,2023-01-21,2023-01-31,West,Fashion,Shirt,2,48529,UPI,Shipped
+1902,C053,2023-10-04,2023-10-06,South,Furniture,Cupboard,4,34675,UPI,Shipped
+1903,C162,2023-01-04,2023-01-07,West,Electronics,Phone,1,42073,Debit Card,Returned
+1904,C033,2023-02-16,2023-02-20,South,Furniture,Cupboard,1,28434,Net Banking,Shipped
+1905,C185,2023-04-12,2023-04-17,West,Furniture,Cupboard,2,20364,UPI,Shipped
+1906,C163,2023-04-14,2023-04-20,West,Electronics,Tablet,4,25254,Debit Card,Shipped
+1907,C109,2023-09-16,2023-09-24,South,Groceries,Rice,4,28509,Credit Card,Delayed
+1908,C077,2023-11-01,2023-11-11,South,Sports,Ball,3,25433,Net Banking,Shipped
+1909,C073,2023-07-12,2023-07-22,West,Electronics,Tablet,2,47349,Net Banking,Shipped
+1910,C049,2023-01-03,2023-01-05,East,Groceries,Bread,4,26363,UPI,Shipped
+1911,C079,2023-11-25,2023-11-28,West,Electronics,Laptop,4,37567,Debit Card,Shipped
+1912,C112,2023-05-11,2023-05-18,West,Fashion,Shirt,4,28289,Debit Card,Shipped
+1913,C009,2023-07-05,2023-07-07,South,Fashion,Dress,4,45134,Debit Card,Shipped
+1914,C155,2023-10-24,2023-10-28,North,Electronics,Laptop,4,26561,COD,Returned
+1915,C021,2023-09-23,2023-09-28,West,Furniture,Bed,3,45840,UPI,Shipped
+1916,C137,2023-12-04,2023-12-12,East,Groceries,Rice,1,42192,COD,Delayed
+1917,C089,2023-03-15,2023-03-21,South,Groceries,Milk,1,11536,Net Banking,Shipped
+1918,C018,2023-12-23,2023-12-31,West,Fashion,Shoes,2,12060,UPI,Shipped
+1919,C035,2023-04-12,2023-04-21,South,Sports,Bat,4,37664,Debit Card,Shipped
+1920,C016,2023-04-04,2023-04-09,East,Groceries,Bread,5,7656,Debit Card,Shipped
+1921,C022,2023-07-13,2023-07-16,East,Electronics,Tablet,1,38880,Debit Card,Shipped
+1922,C173,2023-02-21,2023-02-23,North,Fashion,Shirt,5,3243,Credit Card,Shipped
+1923,C002,2023-07-12,2023-07-22,East,Groceries,Bread,3,40108,Net Banking,Shipped
+1924,C175,2023-06-25,2023-07-02,South,Fashion,Shoes,4,40529,Credit Card,Returned
+1925,C085,2023-02-21,2023-02-23,West,Groceries,Oil,1,39946,Credit Card,Delayed
+1926,C072,2023-12-25,2023-12-30,East,Groceries,Fruits,4,34245,Net Banking,Shipped
+1927,C001,2023-11-23,2023-11-30,North,Fashion,Shirt,3,44928,Net Banking,Shipped
+1928,C125,2023-07-24,2023-07-27,East,Groceries,Bread,1,48621,Net Banking,Shipped
+1929,C050,2023-12-31,2024-01-04,North,Furniture,Bed,1,20249,COD,Returned
+1930,C120,2023-03-28,2023-04-06,North,Groceries,Fruits,2,16448,Debit Card,Shipped
+1931,C169,2023-12-25,2023-12-28,North,Groceries,Rice,2,21897,Net Banking,Delayed
+1932,C057,2023-05-12,2023-05-21,North,Furniture,Cupboard,4,6427,UPI,Delayed
+1933,C148,2023-11-04,2023-11-07,East,Groceries,Bread,5,29136,Debit Card,Shipped
+1934,C030,2023-05-29,2023-06-01,North,Electronics,Tablet,5,12831,Credit Card,Shipped
+1935,C033,2023-06-10,2023-06-18,North,Fashion,Shirt,5,35601,Debit Card,Delayed
+1936,C109,2023-06-13,2023-06-20,South,Sports,Gloves,5,15058,Credit Card,Shipped
+1937,C138,2023-08-24,2023-08-31,South,Fashion,Jeans,4,45063,Net Banking,Shipped
+1938,C073,2023-03-16,2023-03-18,East,Fashion,Dress,1,18420,COD,Shipped
+1939,C056,2023-09-11,2023-09-17,West,Electronics,Tablet,2,47473,Debit Card,Delayed
+1940,C058,2023-12-25,2023-12-27,South,Groceries,Bread,3,43704,Debit Card,Returned
+1941,C141,2023-07-20,2023-07-27,West,Groceries,Milk,4,26128,Credit Card,Shipped
+1942,C073,2023-05-25,2023-05-30,West,Electronics,Phone,3,49800,COD,Delayed
+1943,C014,2023-12-30,2024-01-05,West,Furniture,Cupboard,2,29459,Net Banking,Shipped
+1944,C038,2023-04-18,2023-04-23,South,Electronics,Tablet,5,7181,Debit Card,Shipped
+1945,C110,2023-12-14,2023-12-18,North,Electronics,Tablet,4,12272,Credit Card,Shipped
+1946,C132,2023-11-29,2023-12-06,West,Furniture,Bed,2,2727,Credit Card,Shipped
+1947,C126,2023-06-04,2023-06-08,West,Electronics,Headphones,4,18536,Net Banking,Shipped
+1948,C031,2023-03-01,2023-03-04,North,Groceries,Fruits,2,2009,COD,Shipped
+1949,C147,2023-09-03,2023-09-09,North,Sports,Ball,4,32231,Net Banking,Shipped
+1950,C033,2023-02-20,2023-02-27,North,Sports,Ball,4,46423,Credit Card,Shipped
+1951,C138,2023-09-29,2023-10-08,North,Sports,Gloves,5,47276,Credit Card,Delayed
+1952,C054,2023-12-04,2023-12-07,South,Sports,Ball,1,36854,Net Banking,Delayed
+1953,C032,2023-01-21,2023-01-25,South,Furniture,Chair,5,17327,Credit Card,Shipped
+1954,C032,2023-09-17,2023-09-23,East,Sports,Ball,4,43633,Credit Card,Shipped
+1955,C012,2023-09-23,2023-09-29,West,Furniture,Cupboard,4,46054,UPI,Shipped
+1956,C091,2023-11-07,2023-11-17,South,Electronics,Laptop,2,2907,Debit Card,Shipped
+1957,C056,2023-03-10,2023-03-20,South,Sports,Racket,3,8920,COD,Shipped
+1958,C141,2023-05-11,2023-05-17,West,Furniture,Bed,4,5956,UPI,Shipped
+1959,C178,2023-03-15,2023-03-25,South,Electronics,Tablet,2,47321,UPI,Shipped
+1960,C166,2023-09-19,2023-09-23,West,Furniture,Sofa,4,25334,Credit Card,Returned
+1961,C064,2023-02-09,2023-02-15,North,Sports,Bat,5,27158,Credit Card,Shipped
+1962,C023,2023-07-05,2023-07-12,East,Furniture,Table,3,1146,Credit Card,Shipped
+1963,C057,2023-07-13,2023-07-16,North,Furniture,Cupboard,3,39089,Net Banking,Shipped
+1964,C090,2023-12-25,2023-12-31,East,Sports,Bat,1,11690,UPI,Returned
+1965,C100,2023-04-03,2023-04-10,West,Groceries,Fruits,2,17477,Credit Card,Shipped
+1966,C183,2023-03-21,2023-03-25,South,Groceries,Fruits,3,3964,UPI,Delayed
+1967,C064,2023-12-14,2023-12-22,West,Furniture,Bed,3,31214,COD,Shipped
+1968,C110,2023-09-24,2023-09-29,East,Electronics,Tablet,4,20995,Credit Card,Shipped
+1969,C020,2023-05-03,2023-05-06,South,Sports,Bat,1,49220,UPI,Shipped
+1970,C127,2023-01-06,2023-01-14,South,Groceries,Bread,5,45400,COD,Shipped
+1971,C104,2023-01-08,2023-01-13,North,Groceries,Fruits,3,16505,COD,Shipped
+1972,C011,2023-11-07,2023-11-16,South,Sports,Ball,2,5423,UPI,Delayed
+1973,C132,2023-06-30,2023-07-02,West,Groceries,Bread,2,24963,Credit Card,Shipped
+1974,C174,2023-05-08,2023-05-18,North,Fashion,Jacket,4,19737,UPI,Shipped
+1975,C189,2023-11-20,2023-11-28,South,Fashion,Dress,1,30846,COD,Delayed
+1976,C015,2023-07-02,2023-07-04,West,Fashion,Jacket,3,7523,Credit Card,Shipped
+1977,C185,2023-04-06,2023-04-14,East,Electronics,Laptop,4,32746,Debit Card,Shipped
+1978,C132,2023-03-20,2023-03-28,North,Groceries,Rice,2,43533,UPI,Shipped
+1979,C102,2023-07-11,2023-07-17,East,Groceries,Oil,5,18160,Credit Card,Returned
+1980,C169,2023-08-13,2023-08-17,South,Fashion,Shoes,1,24042,Debit Card,Shipped
+1981,C073,2023-01-21,2023-01-25,West,Groceries,Milk,1,11006,Debit Card,Returned
+1982,C171,2023-05-17,2023-05-20,West,Groceries,Fruits,4,45178,Debit Card,Shipped
+1983,C196,2023-07-24,2023-08-03,West,Furniture,Chair,1,1886,Debit Card,Shipped
+1984,C129,2023-01-07,2023-01-12,North,Fashion,Shoes,5,48828,Credit Card,Shipped
+1985,C075,2023-05-25,2023-06-03,North,Groceries,Oil,5,10493,COD,Shipped
+1986,C072,2023-02-28,2023-03-06,South,Groceries,Oil,4,46798,Credit Card,Delayed
+1987,C129,2023-11-09,2023-11-13,South,Sports,Ball,2,8394,Debit Card,Shipped
+1988,C071,2023-04-09,2023-04-13,West,Electronics,Camera,2,6459,Credit Card,Shipped
+1989,C135,2023-06-06,2023-06-11,South,Fashion,Shoes,4,4520,COD,Shipped
+1990,C014,2023-06-05,2023-06-08,East,Fashion,Jacket,3,47134,Net Banking,Shipped
+1991,C013,2023-04-04,2023-04-06,North,Electronics,Tablet,2,19198,Net Banking,Shipped
+1992,C156,2023-02-21,2023-03-01,South,Fashion,Shoes,3,22407,UPI,Shipped
+1993,C172,2023-01-07,2023-01-17,South,Fashion,Jacket,3,49188,COD,Shipped
+1994,C096,2023-05-02,2023-05-08,South,Sports,Shoes,1,7470,Debit Card,Shipped
+1995,C155,2023-03-03,2023-03-05,South,Furniture,Bed,1,5407,COD,Shipped
+1996,C078,2023-08-31,2023-09-05,South,Electronics,Phone,2,27907,COD,Delayed
+1997,C195,2023-10-14,2023-10-21,East,Groceries,Rice,4,4937,Net Banking,Shipped
+1998,C129,2023-01-12,2023-01-16,East,Furniture,Sofa,1,37604,Credit Card,Delayed
+1999,C178,2023-04-08,2023-04-16,West,Sports,Gloves,1,11347,Net Banking,Delayed
+2000,C099,2023-10-15,2023-10-23,West,Sports,Racket,2,12562,Credit Card,Shipped
